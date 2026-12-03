@@ -15,12 +15,12 @@
   "summary": {
     "all": {
       "extractive": {
-        "required_facts": "32/36",
-        "exact_sources": "32/36",
-        "supported_facts": "32/36",
-        "resolved_citations": "36/36",
+        "required_facts": "36/36",
+        "exact_sources": "36/36",
+        "supported_facts": "36/36",
+        "resolved_citations": "40/40",
         "declined_unanswerable": "10/10",
-        "declined_answerable": "4/36",
+        "declined_answerable": "0/36",
         "calls": 0,
         "genuine": 0,
         "fallbacks": 0,
@@ -31,22 +31,22 @@
         "generation_ms_calls_p50_p95": null
       },
       "ollama": {
-        "required_facts": "31/36",
-        "exact_sources": "32/36",
-        "supported_facts": "31/36",
-        "resolved_citations": "36/36",
+        "required_facts": "35/36",
+        "exact_sources": "36/36",
+        "supported_facts": "35/36",
+        "resolved_citations": "40/40",
         "declined_unanswerable": "10/10",
-        "declined_answerable": "4/36",
-        "calls": 32,
-        "genuine": 32,
+        "declined_answerable": "0/36",
+        "calls": 36,
+        "genuine": 36,
         "fallbacks": 0,
         "generation_ms_all_p50_p95": [
-          594.2,
-          1154.3
+          612.9,
+          1597.0
         ],
         "generation_ms_calls_p50_p95": [
-          645.7,
-          1331.8
+          649.9,
+          1768.3
         ]
       }
     },
@@ -78,23 +78,23 @@
         "genuine": 16,
         "fallbacks": 0,
         "generation_ms_all_p50_p95": [
-          624.7,
-          1494.4
+          649.9,
+          2142.0
         ],
         "generation_ms_calls_p50_p95": [
-          675.8,
-          1550.9
+          692.0,
+          2534.7
         ]
       }
     },
     "held": {
       "extractive": {
-        "required_facts": "16/20",
-        "exact_sources": "16/20",
-        "supported_facts": "16/20",
-        "resolved_citations": "18/18",
+        "required_facts": "20/20",
+        "exact_sources": "20/20",
+        "supported_facts": "20/20",
+        "resolved_citations": "22/22",
         "declined_unanswerable": "6/6",
-        "declined_answerable": "4/20",
+        "declined_answerable": "0/20",
         "calls": 0,
         "genuine": 0,
         "fallbacks": 0,
@@ -105,22 +105,22 @@
         "generation_ms_calls_p50_p95": null
       },
       "ollama": {
-        "required_facts": "15/20",
-        "exact_sources": "16/20",
-        "supported_facts": "15/20",
-        "resolved_citations": "18/18",
+        "required_facts": "19/20",
+        "exact_sources": "20/20",
+        "supported_facts": "19/20",
+        "resolved_citations": "22/22",
         "declined_unanswerable": "6/6",
-        "declined_answerable": "4/20",
-        "calls": 16,
-        "genuine": 16,
+        "declined_answerable": "0/20",
+        "calls": 20,
+        "genuine": 20,
         "fallbacks": 0,
         "generation_ms_all_p50_p95": [
-          520.9,
-          941.9
+          582.0,
+          1095.2
         ],
         "generation_ms_calls_p50_p95": [
-          614.3,
-          1042.1
+          614.7,
+          1140.2
         ]
       }
     }
@@ -188,7 +188,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 9157.57300000405,
+            "retrieval": 9468.959300022107,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -229,9 +229,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 9157.57300000405,
+            "retrieval": 9468.959300022107,
             "reranking": 0.0,
-            "generation": 518.6693000141531
+            "generation": 4007.014899980277
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -306,7 +306,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.757499976549298,
+            "retrieval": 21.371699986048043,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -347,9 +347,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.757499976549298,
+            "retrieval": 21.371699986048043,
             "reranking": 0.0,
-            "generation": 795.6587999942712
+            "generation": 704.2335000005551
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -424,7 +424,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.292799956630915,
+            "retrieval": 22.66710001276806,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -465,9 +465,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.292799956630915,
+            "retrieval": 22.66710001276806,
             "reranking": 0.0,
-            "generation": 667.2593000112101
+            "generation": 1014.0524000162259
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -542,7 +542,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 20.44329995987937,
+            "retrieval": 33.02229999098927,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -583,9 +583,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 20.44329995987937,
+            "retrieval": 33.02229999098927,
             "reranking": 0.0,
-            "generation": 851.4118000166491
+            "generation": 786.9007000117563
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -677,7 +677,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 26.76220005378127,
+            "retrieval": 20.50369995413348,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -731,9 +731,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 26.76220005378127,
+            "retrieval": 20.50369995413348,
             "reranking": 0.0,
-            "generation": 1480.3194999694824
+            "generation": 2043.8832000363618
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -826,7 +826,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.58569997502491,
+            "retrieval": 23.86859996477142,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -880,9 +880,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.58569997502491,
+            "retrieval": 23.86859996477142,
             "reranking": 0.0,
-            "generation": 1762.599399953615
+            "generation": 1676.490499987267
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -940,7 +940,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 20.10109997354448,
+            "retrieval": 23.220300034154207,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -967,7 +967,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 20.10109997354448,
+            "retrieval": 23.220300034154207,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1024,7 +1024,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.167099962942302,
+            "retrieval": 19.670300011057407,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1051,7 +1051,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.167099962942302,
+            "retrieval": 19.670300011057407,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1126,7 +1126,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 17.392000008840114,
+            "retrieval": 19.258600019384176,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1167,9 +1167,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 17.392000008840114,
+            "retrieval": 19.258600019384176,
             "reranking": 0.0,
-            "generation": 684.368199959863
+            "generation": 703.1505000195466
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -1244,7 +1244,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.337300036568195,
+            "retrieval": 24.339499999769032,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1285,9 +1285,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.337300036568195,
+            "retrieval": 24.339499999769032,
             "reranking": 0.0,
-            "generation": 597.2437000018544
+            "generation": 544.4763000123203
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -1362,7 +1362,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 17.922599974554032,
+            "retrieval": 17.442199983634055,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1403,9 +1403,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 17.922599974554032,
+            "retrieval": 17.442199983634055,
             "reranking": 0.0,
-            "generation": 587.136400048621
+            "generation": 657.3260999866761
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -1480,7 +1480,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 17.721100011840463,
+            "retrieval": 24.076900037471205,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1521,9 +1521,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 17.721100011840463,
+            "retrieval": 24.076900037471205,
             "reranking": 0.0,
-            "generation": 521.0668000509031
+            "generation": 572.2401999519207
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -1598,7 +1598,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 18.577300012111664,
+            "retrieval": 24.36479995958507,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1639,9 +1639,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 18.577300012111664,
+            "retrieval": 24.36479995958507,
             "reranking": 0.0,
-            "generation": 710.6442000367679
+            "generation": 680.8539999765344
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -1716,7 +1716,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 23.302100016735494,
+            "retrieval": 26.66739997221157,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1757,9 +1757,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 23.302100016735494,
+            "retrieval": 26.66739997221157,
             "reranking": 0.0,
-            "generation": 540.6943000270985
+            "generation": 510.6355000170879
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -1834,7 +1834,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.19879999756813,
+            "retrieval": 19.310500007122755,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1875,9 +1875,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.19879999756813,
+            "retrieval": 19.310500007122755,
             "reranking": 0.0,
-            "generation": 815.8081999863498
+            "generation": 632.6259000343271
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -1952,7 +1952,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 18.815399962477386,
+            "retrieval": 21.14560001064092,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1993,9 +1993,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 18.815399962477386,
+            "retrieval": 21.14560001064092,
             "reranking": 0.0,
-            "generation": 606.7959999782033
+            "generation": 642.5175999756902
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -2070,7 +2070,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 32.01099997386336,
+            "retrieval": 19.910200033336878,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2111,9 +2111,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 32.01099997386336,
+            "retrieval": 19.910200033336878,
             "reranking": 0.0,
-            "generation": 983.5339999990538
+            "generation": 747.515499999281
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -2188,7 +2188,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.467900020070374,
+            "retrieval": 20.120800007134676,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2229,9 +2229,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.467900020070374,
+            "retrieval": 20.120800007134676,
             "reranking": 0.0,
-            "generation": 642.5172000308521
+            "generation": 618.9243000117131
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -2288,7 +2288,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.517900014761835,
+            "retrieval": 19.014200021047145,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2315,7 +2315,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.517900014761835,
+            "retrieval": 19.014200021047145,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2372,7 +2372,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.801300019025803,
+            "retrieval": 17.458099988289177,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2399,7 +2399,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.801300019025803,
+            "retrieval": 17.458099988289177,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2491,7 +2491,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 17.73800002411008,
+            "retrieval": 24.428400036413223,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2545,9 +2545,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 17.73800002411008,
+            "retrieval": 24.428400036413223,
             "reranking": 0.0,
-            "generation": 986.0859999898821
+            "generation": 1358.7160999886692
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -2640,7 +2640,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 25.414599978830665,
+            "retrieval": 22.814499970991164,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2694,9 +2694,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 25.414599978830665,
+            "retrieval": 22.814499970991164,
             "reranking": 0.0,
-            "generation": 1210.3152999770828
+            "generation": 1128.716799954418
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -2772,7 +2772,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 25.336399965453893,
+            "retrieval": 31.43969998927787,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2813,9 +2813,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 25.336399965453893,
+            "retrieval": 31.43969998927787,
             "reranking": 0.0,
-            "generation": 593.9121999545023
+            "generation": 822.7649999898858
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -2890,7 +2890,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.824799991212785,
+            "retrieval": 25.29120002873242,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2931,9 +2931,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.824799991212785,
+            "retrieval": 25.29120002873242,
             "reranking": 0.0,
-            "generation": 623.5375999822281
+            "generation": 630.1418999792077
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -3008,7 +3008,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 23.603799985721707,
+            "retrieval": 20.378899993374944,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3049,9 +3049,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 23.603799985721707,
+            "retrieval": 20.378899993374944,
             "reranking": 0.0,
-            "generation": 671.4047999703325
+            "generation": 679.385400027968
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -3101,8 +3101,8 @@
       ],
       "extractive": {
         "answer": {
-          "text": "2025-12-31: insufficient supporting evidence in the selected scope.",
-          "status": "insufficient evidence",
+          "text": "2025-12-31 [E1] Employees receive 3 paid days per year to care for a sick dependent.",
+          "status": "answered",
           "retrieval_mode": "dense",
           "answer_mode": "extractive",
           "dates": [
@@ -3112,26 +3112,40 @@
             "region": null,
             "employee": null
           },
-          "citations": [],
+          "citations": [
+            {
+              "evidence_id": "E1",
+              "date": "2025-12-31",
+              "policy_id": "LEV-GL-017",
+              "version": 1,
+              "section": "C1",
+              "heading": "Caregiver leave entitlement",
+              "page": null,
+              "excerpt": "Employees receive 3 paid days per year to care for a sick dependent.",
+              "source": "LEV-GL-017-v1.md"
+            }
+          ],
           "timings_ms": {
-            "retrieval": 23.19739997619763,
+            "retrieval": 21.340500039514154,
             "reranking": 0.0,
             "generation": 0.0
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
         },
-        "resolved": [],
-        "exact_sources": false,
-        "required_facts": false,
-        "supported_facts": false
+        "resolved": [
+          true
+        ],
+        "exact_sources": true,
+        "required_facts": true,
+        "supported_facts": true
       },
       "ollama": {
         "answer": {
-          "text": "2025-12-31: insufficient supporting evidence in the selected scope.",
-          "status": "insufficient evidence",
+          "text": "2025-12-31 [E1] Employees receive 3 paid days per year to care for a sick dependent.",
+          "status": "answered",
           "retrieval_mode": "dense",
-          "answer_mode": "extractive",
+          "answer_mode": "ollama",
           "dates": [
             "2025-12-31"
           ],
@@ -3139,19 +3153,33 @@
             "region": null,
             "employee": null
           },
-          "citations": [],
+          "citations": [
+            {
+              "evidence_id": "E1",
+              "date": "2025-12-31",
+              "policy_id": "LEV-GL-017",
+              "version": 1,
+              "section": "C1",
+              "heading": "Caregiver leave entitlement",
+              "page": null,
+              "excerpt": "Employees receive 3 paid days per year to care for a sick dependent.",
+              "source": "LEV-GL-017-v1.md"
+            }
+          ],
           "timings_ms": {
-            "retrieval": 23.19739997619763,
+            "retrieval": 21.340500039514154,
             "reranking": 0.0,
-            "generation": 0.0
+            "generation": 578.7753000040539
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
         },
-        "resolved": [],
-        "exact_sources": false,
-        "required_facts": false,
-        "supported_facts": false
+        "resolved": [
+          true
+        ],
+        "exact_sources": true,
+        "required_facts": true,
+        "supported_facts": true
       }
     },
     {
@@ -3216,7 +3244,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 26.484799978788942,
+            "retrieval": 23.553900013212115,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3257,9 +3285,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 26.484799978788942,
+            "retrieval": 23.553900013212115,
             "reranking": 0.0,
-            "generation": 809.1738000512123
+            "generation": 994.4984000176191
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -3309,8 +3337,8 @@
       ],
       "extractive": {
         "answer": {
-          "text": "2025-12-31: insufficient supporting evidence in the selected scope.",
-          "status": "insufficient evidence",
+          "text": "2025-12-31 [E1] A purchase order (PO) is required before committing more than USD 500 to a supplier.",
+          "status": "answered",
           "retrieval_mode": "dense",
           "answer_mode": "extractive",
           "dates": [
@@ -3320,26 +3348,40 @@
             "region": null,
             "employee": null
           },
-          "citations": [],
+          "citations": [
+            {
+              "evidence_id": "E1",
+              "date": "2025-12-31",
+              "policy_id": "PRC-GL-003",
+              "version": 1,
+              "section": "P1",
+              "heading": "Purchase orders",
+              "page": null,
+              "excerpt": "A purchase order (PO) is required before committing more than USD 500 to a supplier.",
+              "source": "PRC-GL-003-v1.md"
+            }
+          ],
           "timings_ms": {
-            "retrieval": 17.083199985790998,
+            "retrieval": 18.219700024928898,
             "reranking": 0.0,
             "generation": 0.0
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
         },
-        "resolved": [],
-        "exact_sources": false,
-        "required_facts": false,
-        "supported_facts": false
+        "resolved": [
+          true
+        ],
+        "exact_sources": true,
+        "required_facts": true,
+        "supported_facts": true
       },
       "ollama": {
         "answer": {
-          "text": "2025-12-31: insufficient supporting evidence in the selected scope.",
-          "status": "insufficient evidence",
+          "text": "2025-12-31 [E1] A purchase order (PO) is required before committing more than USD 500 to a supplier.",
+          "status": "answered",
           "retrieval_mode": "dense",
-          "answer_mode": "extractive",
+          "answer_mode": "ollama",
           "dates": [
             "2025-12-31"
           ],
@@ -3347,19 +3389,33 @@
             "region": null,
             "employee": null
           },
-          "citations": [],
+          "citations": [
+            {
+              "evidence_id": "E1",
+              "date": "2025-12-31",
+              "policy_id": "PRC-GL-003",
+              "version": 1,
+              "section": "P1",
+              "heading": "Purchase orders",
+              "page": null,
+              "excerpt": "A purchase order (PO) is required before committing more than USD 500 to a supplier.",
+              "source": "PRC-GL-003-v1.md"
+            }
+          ],
           "timings_ms": {
-            "retrieval": 17.083199985790998,
+            "retrieval": 18.219700024928898,
             "reranking": 0.0,
-            "generation": 0.0
+            "generation": 622.6331000216305
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
         },
-        "resolved": [],
-        "exact_sources": false,
-        "required_facts": false,
-        "supported_facts": false
+        "resolved": [
+          true
+        ],
+        "exact_sources": true,
+        "required_facts": true,
+        "supported_facts": true
       }
     },
     {
@@ -3424,7 +3480,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 17.50950003042817,
+            "retrieval": 22.912600019481033,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3465,9 +3521,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 17.50950003042817,
+            "retrieval": 22.912600019481033,
             "reranking": 0.0,
-            "generation": 542.5959000131115
+            "generation": 534.731500025373
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -3517,8 +3573,8 @@
       ],
       "extractive": {
         "answer": {
-          "text": "2025-12-31: insufficient supporting evidence in the selected scope.",
-          "status": "insufficient evidence",
+          "text": "2025-12-31 [E1] Obtain 3 written quotes for procurement above USD 5,000.",
+          "status": "answered",
           "retrieval_mode": "dense",
           "answer_mode": "extractive",
           "dates": [
@@ -3528,26 +3584,40 @@
             "region": null,
             "employee": null
           },
-          "citations": [],
+          "citations": [
+            {
+              "evidence_id": "E1",
+              "date": "2025-12-31",
+              "policy_id": "PRC-GL-003",
+              "version": 1,
+              "section": "P2",
+              "heading": "Competitive procurement",
+              "page": null,
+              "excerpt": "Obtain 3 written quotes for procurement above USD 5,000.",
+              "source": "PRC-GL-003-v1.md"
+            }
+          ],
           "timings_ms": {
-            "retrieval": 20.15739999478683,
+            "retrieval": 22.851700021419674,
             "reranking": 0.0,
             "generation": 0.0
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
         },
-        "resolved": [],
-        "exact_sources": false,
-        "required_facts": false,
-        "supported_facts": false
+        "resolved": [
+          true
+        ],
+        "exact_sources": true,
+        "required_facts": true,
+        "supported_facts": true
       },
       "ollama": {
         "answer": {
-          "text": "2025-12-31: insufficient supporting evidence in the selected scope.",
-          "status": "insufficient evidence",
+          "text": "2025-12-31 [E1] Obtain 3 written quotes for procurement above USD 5,000.",
+          "status": "answered",
           "retrieval_mode": "dense",
-          "answer_mode": "extractive",
+          "answer_mode": "ollama",
           "dates": [
             "2025-12-31"
           ],
@@ -3555,19 +3625,33 @@
             "region": null,
             "employee": null
           },
-          "citations": [],
+          "citations": [
+            {
+              "evidence_id": "E1",
+              "date": "2025-12-31",
+              "policy_id": "PRC-GL-003",
+              "version": 1,
+              "section": "P2",
+              "heading": "Competitive procurement",
+              "page": null,
+              "excerpt": "Obtain 3 written quotes for procurement above USD 5,000.",
+              "source": "PRC-GL-003-v1.md"
+            }
+          ],
           "timings_ms": {
-            "retrieval": 20.15739999478683,
+            "retrieval": 22.851700021419674,
             "reranking": 0.0,
-            "generation": 0.0
+            "generation": 564.7603999823332
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
         },
-        "resolved": [],
-        "exact_sources": false,
-        "required_facts": false,
-        "supported_facts": false
+        "resolved": [
+          true
+        ],
+        "exact_sources": true,
+        "required_facts": true,
+        "supported_facts": true
       }
     },
     {
@@ -3632,7 +3716,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 23.141499958001077,
+            "retrieval": 19.240599998738617,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3673,9 +3757,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 23.141499958001077,
+            "retrieval": 19.240599998738617,
             "reranking": 0.0,
-            "generation": 734.3474000226706
+            "generation": 737.5594000332057
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -3750,7 +3834,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 26.693299994803965,
+            "retrieval": 19.3542999913916,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3791,9 +3875,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 26.693299994803965,
+            "retrieval": 19.3542999913916,
             "reranking": 0.0,
-            "generation": 598.8523000269197
+            "generation": 604.0063999826089
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -3868,7 +3952,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 18.98529997561127,
+            "retrieval": 17.786099982913584,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3909,9 +3993,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 18.98529997561127,
+            "retrieval": 17.786099982913584,
             "reranking": 0.0,
-            "generation": 722.17239998281
+            "generation": 660.90889996849
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -3986,7 +4070,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 18.152400036342442,
+            "retrieval": 19.442700024228543,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4027,9 +4111,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 18.152400036342442,
+            "retrieval": 19.442700024228543,
             "reranking": 0.0,
-            "generation": 438.86829999974
+            "generation": 426.2155999895185
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -4104,7 +4188,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 38.12929999548942,
+            "retrieval": 21.053900010883808,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4145,9 +4229,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 38.12929999548942,
+            "retrieval": 21.053900010883808,
             "reranking": 0.0,
-            "generation": 648.9534000284038
+            "generation": 606.8377000046894
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -4197,8 +4281,8 @@
       ],
       "extractive": {
         "answer": {
-          "text": "2025-12-31: insufficient supporting evidence in the selected scope.",
-          "status": "insufficient evidence",
+          "text": "2025-12-31 [E1] The evening meal allowance is GBP 28 per traveller. Alcohol is excluded.",
+          "status": "answered",
           "retrieval_mode": "dense",
           "answer_mode": "extractive",
           "dates": [
@@ -4208,26 +4292,40 @@
             "region": "UK",
             "employee": null
           },
-          "citations": [],
+          "citations": [
+            {
+              "evidence_id": "E1",
+              "date": "2025-12-31",
+              "policy_id": "EXP-UK-005",
+              "version": 1,
+              "section": "F1",
+              "heading": "Evening meal cap",
+              "page": null,
+              "excerpt": "The evening meal allowance is GBP 28 per traveller. Alcohol is excluded.",
+              "source": "EXP-UK-005-v1.md"
+            }
+          ],
           "timings_ms": {
-            "retrieval": 21.58860000781715,
+            "retrieval": 18.741499981842935,
             "reranking": 0.0,
             "generation": 0.0
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
         },
-        "resolved": [],
-        "exact_sources": false,
-        "required_facts": false,
-        "supported_facts": false
+        "resolved": [
+          true
+        ],
+        "exact_sources": true,
+        "required_facts": true,
+        "supported_facts": true
       },
       "ollama": {
         "answer": {
-          "text": "2025-12-31: insufficient supporting evidence in the selected scope.",
-          "status": "insufficient evidence",
+          "text": "2025-12-31 [E1] The evening meal allowance is GBP 28 per traveller.",
+          "status": "answered",
           "retrieval_mode": "dense",
-          "answer_mode": "extractive",
+          "answer_mode": "ollama",
           "dates": [
             "2025-12-31"
           ],
@@ -4235,19 +4333,33 @@
             "region": "UK",
             "employee": null
           },
-          "citations": [],
+          "citations": [
+            {
+              "evidence_id": "E1",
+              "date": "2025-12-31",
+              "policy_id": "EXP-UK-005",
+              "version": 1,
+              "section": "F1",
+              "heading": "Evening meal cap",
+              "page": null,
+              "excerpt": "The evening meal allowance is GBP 28 per traveller. Alcohol is excluded.",
+              "source": "EXP-UK-005-v1.md"
+            }
+          ],
           "timings_ms": {
-            "retrieval": 21.58860000781715,
+            "retrieval": 18.741499981842935,
             "reranking": 0.0,
-            "generation": 0.0
+            "generation": 482.28880000533536
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
         },
-        "resolved": [],
-        "exact_sources": false,
-        "required_facts": false,
-        "supported_facts": false
+        "resolved": [
+          true
+        ],
+        "exact_sources": true,
+        "required_facts": true,
+        "supported_facts": true
       }
     },
     {
@@ -4312,7 +4424,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 18.475999997463077,
+            "retrieval": 17.254400008823723,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4353,9 +4465,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 18.475999997463077,
+            "retrieval": 17.254400008823723,
             "reranking": 0.0,
-            "generation": 594.417100015562
+            "generation": 682.4662999715656
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -4430,7 +4542,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 18.834699993021786,
+            "retrieval": 18.944799958262593,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4471,9 +4583,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 18.834699993021786,
+            "retrieval": 18.944799958262593,
             "reranking": 0.0,
-            "generation": 499.27690002368763
+            "generation": 545.2481000102125
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -4548,7 +4660,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.661999984644353,
+            "retrieval": 23.62120000179857,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4589,9 +4701,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.661999984644353,
+            "retrieval": 23.62120000179857,
             "reranking": 0.0,
-            "generation": 605.0562000018544
+            "generation": 585.2439999580383
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -4666,7 +4778,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 20.17659996636212,
+            "retrieval": 19.970300025306642,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4707,9 +4819,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 20.17659996636212,
+            "retrieval": 19.970300025306642,
             "reranking": 0.0,
-            "generation": 472.04210003837943
+            "generation": 458.4263000288047
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -4766,7 +4878,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 18.867800012230873,
+            "retrieval": 16.86229999177158,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4793,7 +4905,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 18.867800012230873,
+            "retrieval": 16.86229999177158,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4850,7 +4962,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 21.586599992588162,
+            "retrieval": 19.55890003591776,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4877,7 +4989,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 21.586599992588162,
+            "retrieval": 19.55890003591776,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4934,7 +5046,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.950499990954995,
+            "retrieval": 17.58049998898059,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4961,7 +5073,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.950499990954995,
+            "retrieval": 17.58049998898059,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -5018,7 +5130,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.334600016009063,
+            "retrieval": 17.60590000776574,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -5045,7 +5157,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.334600016009063,
+            "retrieval": 17.60590000776574,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -5102,7 +5214,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.832200021483004,
+            "retrieval": 17.13009999366477,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -5129,7 +5241,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.832200021483004,
+            "retrieval": 17.13009999366477,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -5186,7 +5298,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.008099974598736,
+            "retrieval": 18.87880003778264,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -5213,7 +5325,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.008099974598736,
+            "retrieval": 18.87880003778264,
             "reranking": 0.0,
             "generation": 0.0
           },

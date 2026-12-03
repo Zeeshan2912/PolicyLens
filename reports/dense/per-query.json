@@ -52,12 +52,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      18.4163999510929,
-      19.3112000124529,
-      17.783899966161698
+      16.86790003441274,
+      17.8456999710761,
+      17.243999987840652
     ],
     "stages_ms": {
-      "retrieval": 17.596499994397163,
+      "retrieval": 17.06039998680353,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -123,12 +123,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      17.666200001258403,
-      18.99250003043562,
-      22.383200004696846
+      16.22669998323545,
+      16.966599971055984,
+      17.470400023739785
     ],
     "stages_ms": {
-      "retrieval": 22.201300016604364,
+      "retrieval": 17.295500030741096,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -194,12 +194,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      22.344800003338605,
-      20.877800008747727,
-      19.79440002469346
+      22.09210000000894,
+      23.534099978860468,
+      16.861599986441433
     ],
     "stages_ms": {
-      "retrieval": 19.525600015185773,
+      "retrieval": 16.66640001349151,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -265,12 +265,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      17.19700003741309,
-      17.703299992717803,
-      22.414699953515083
+      15.964399965014309,
+      15.813299978617579,
+      18.058900022879243
     ],
     "stages_ms": {
-      "retrieval": 22.293200017884374,
+      "retrieval": 17.953800037503242,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -345,12 +345,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      21.40450000297278,
-      18.57919996837154,
-      19.80599999660626
+      22.80790003715083,
+      18.7780000269413,
+      21.29499998409301
     ],
     "stages_ms": {
-      "retrieval": 19.59290000377223,
+      "retrieval": 21.050299983471632,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -431,12 +431,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      17.667600011918694,
-      17.942899954505265,
-      17.218100023455918
+      18.75559997279197,
+      17.36430003074929,
+      19.339799997396767
     ],
     "stages_ms": {
-      "retrieval": 17.1200999757275,
+      "retrieval": 19.22529999865219,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -497,12 +497,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      17.319599981419742,
-      16.77609997568652,
-      16.641700000036508
+      18.454300006851554,
+      16.259700001683086,
+      16.070300014689565
     ],
     "stages_ms": {
-      "retrieval": 16.55069994740188,
+      "retrieval": 15.966099977958947,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -557,12 +557,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      16.725099994800985,
-      17.55420002155006,
-      16.71270001679659
+      18.63110001431778,
+      16.31689997157082,
+      16.572699998505414
     ],
     "stages_ms": {
-      "retrieval": 16.616999986581504,
+      "retrieval": 16.47679996676743,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -628,12 +628,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      17.20139995450154,
-      19.345599983353168,
-      16.971000004559755
+      16.97909994982183,
+      16.621600021608174,
+      15.98049997119233
     ],
     "stages_ms": {
-      "retrieval": 16.867000027559698,
+      "retrieval": 15.896299970336258,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -699,12 +699,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      15.47079998999834,
-      16.02919999277219,
-      16.145600005984306
+      15.965500031597912,
+      15.184600022621453,
+      15.975799993611872
     ],
     "stages_ms": {
-      "retrieval": 16.054200008511543,
+      "retrieval": 15.890299982856959,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -770,12 +770,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      16.45170000847429,
-      17.151499981991947,
-      16.194800031371415
+      15.560999978333712,
+      14.000399969518185,
+      14.349000004585832
     ],
     "stages_ms": {
-      "retrieval": 16.116200014948845,
+      "retrieval": 14.269999985117465,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -841,12 +841,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      17.451399995479733,
-      17.71280000684783,
-      16.74349996028468
+      15.52409998839721,
+      15.728600032161921,
+      16.338099958375096
     ],
     "stages_ms": {
-      "retrieval": 16.652300022542477,
+      "retrieval": 16.24710002215579,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -912,12 +912,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      17.372099973727018,
-      17.722300020977855,
-      17.34690001467243
+      15.532199991866946,
+      16.421000007539988,
+      16.671699995640665
     ],
     "stages_ms": {
-      "retrieval": 17.234999977517873,
+      "retrieval": 16.574199951719493,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -983,12 +983,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      19.87110002664849,
-      18.047100049443543,
-      24.896000046283007
+      15.566399961244315,
+      16.13030000589788,
+      16.47229999070987
     ],
     "stages_ms": {
-      "retrieval": 24.7901999973692,
+      "retrieval": 16.347700031474233,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -1054,12 +1054,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      17.436299996916205,
-      20.485800050664693,
-      16.23840001411736
+      14.733499963767827,
+      15.448000049218535,
+      14.799399999901652
     ],
     "stages_ms": {
-      "retrieval": 16.151899995747954,
+      "retrieval": 14.719400031026453,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -1125,12 +1125,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      21.806700038723648,
-      17.92920002480969,
-      16.951499972492456
+      15.774200030136853,
+      16.400199965573847,
+      15.371299989055842
     ],
     "stages_ms": {
-      "retrieval": 16.859700030181557,
+      "retrieval": 15.262800035998225,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -1196,12 +1196,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      16.629200021270663,
-      17.830199969466776,
-      17.22659997176379
+      15.858199971262366,
+      15.652200032491237,
+      15.089599997736514
     ],
     "stages_ms": {
-      "retrieval": 17.11120002437383,
+      "retrieval": 14.993300021160394,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -1267,12 +1267,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      17.112300032749772,
-      17.359000048600137,
-      19.500399997923523
+      16.67989999987185,
+      16.33010001387447,
+      15.42790001258254
     ],
     "stages_ms": {
-      "retrieval": 19.404799968469888,
+      "retrieval": 15.28559997677803,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -1327,12 +1327,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      16.798100026790053,
-      16.6977999615483,
-      20.248199987690896
+      16.249599982984364,
+      14.846500009298325,
+      14.86200001090765
     ],
     "stages_ms": {
-      "retrieval": 20.145899965427816,
+      "retrieval": 14.779299963265657,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -1387,12 +1387,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      19.009899988304824,
-      17.248600022867322,
-      18.156199948862195
+      15.800199995283037,
+      15.050399990286678,
+      17.060100042726845
     ],
     "stages_ms": {
-      "retrieval": 18.057100009173155,
+      "retrieval": 16.979900014121085,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -1467,12 +1467,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      20.82559996051714,
-      21.574900019913912,
-      23.91910000005737
+      18.686499970499426,
+      18.426999973598868,
+      15.709700004663318
     ],
     "stages_ms": {
-      "retrieval": 23.577099957037717,
+      "retrieval": 15.463199990335852,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -1553,12 +1553,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      25.48189996741712,
-      23.799800022970885,
-      21.91879996098578
+      20.41800000006333,
+      22.10100000957027,
+      26.241399988066405
     ],
     "stages_ms": {
-      "retrieval": 21.78700000513345,
+      "retrieval": 26.09240001766011,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -1630,12 +1630,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      20.96049999818206,
-      18.808499968145043,
-      22.519699996337295
+      20.14259999850765,
+      18.782900006044656,
+      19.784699950832874
     ],
     "stages_ms": {
-      "retrieval": 22.308900021016598,
+      "retrieval": 19.604199973400682,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -1701,12 +1701,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      24.19299999019131,
-      23.989800014533103,
-      25.626700022257864
+      22.92780001880601,
+      19.534200022462755,
+      18.35100003518164
     ],
     "stages_ms": {
-      "retrieval": 25.36819997476414,
+      "retrieval": 18.176599987782538,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -1772,12 +1772,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      23.8480000407435,
-      22.35879999352619,
-      24.47439997922629
+      19.595999969169497,
+      18.786500033456832,
+      18.792299961205572
     ],
     "stages_ms": {
-      "retrieval": 24.362900003325194,
+      "retrieval": 18.686400027945638,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -1826,24 +1826,29 @@
         "LEV-GL-017@1/C2"
       ]
     ],
-    "citations": [],
-    "answer": "2025-12-31: insufficient supporting evidence in the selected scope.",
-    "status": "insufficient evidence",
+    "citations": [
+      [
+        "2025-12-31",
+        "LEV-GL-017@1/C1"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] Employees receive 3 paid days per year to care for a sick dependent.",
+    "status": "answered",
     "recall": 1.0,
     "mrr": 1.0,
     "all_found": 1,
-    "facts": false,
-    "support": false,
+    "facts": true,
+    "support": true,
     "ids_resolve": true,
     "eligible": true,
-    "correct_periods": false,
+    "correct_periods": true,
     "timings_ms": [
-      20.565000013448298,
-      18.82660004775971,
-      19.54689994454384
+      17.80440000584349,
+      16.150200041010976,
+      18.0267000105232
     ],
     "stages_ms": {
-      "retrieval": 19.424600002821535,
+      "retrieval": 17.923499981407076,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -1909,12 +1914,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      20.51249996293336,
-      20.29960002982989,
-      24.19760002521798
+      20.660199981648475,
+      21.771300002001226,
+      20.45050001470372
     ],
     "stages_ms": {
-      "retrieval": 24.058600014541298,
+      "retrieval": 20.30250005191192,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -1963,24 +1968,29 @@
         "EXP-UK-005@1/F2"
       ]
     ],
-    "citations": [],
-    "answer": "2025-12-31: insufficient supporting evidence in the selected scope.",
-    "status": "insufficient evidence",
+    "citations": [
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P1"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] A purchase order (PO) is required before committing more than USD 500 to a supplier.",
+    "status": "answered",
     "recall": 1.0,
     "mrr": 1.0,
     "all_found": 1,
-    "facts": false,
-    "support": false,
+    "facts": true,
+    "support": true,
     "ids_resolve": true,
     "eligible": true,
-    "correct_periods": false,
+    "correct_periods": true,
     "timings_ms": [
-      22.134099970571697,
-      21.268800017423928,
-      18.658299988601357
+      18.878200033213943,
+      20.424499991349876,
+      20.587500010151416
     ],
     "stages_ms": {
-      "retrieval": 18.520299985539168,
+      "retrieval": 20.48780000768602,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -2046,12 +2056,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      21.93069999339059,
-      19.757999980356544,
-      21.407200023531914
+      21.239800029434264,
+      20.45980002731085,
+      19.75259999744594
     ],
     "stages_ms": {
-      "retrieval": 21.287000039592385,
+      "retrieval": 19.63549997890368,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -2100,24 +2110,29 @@
         "REM-GL-020@1/N1"
       ]
     ],
-    "citations": [],
-    "answer": "2025-12-31: insufficient supporting evidence in the selected scope.",
-    "status": "insufficient evidence",
+    "citations": [
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P2"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] Obtain 3 written quotes for procurement above USD 5,000.",
+    "status": "answered",
     "recall": 1.0,
     "mrr": 1.0,
     "all_found": 1,
-    "facts": false,
-    "support": false,
+    "facts": true,
+    "support": true,
     "ids_resolve": true,
     "eligible": true,
-    "correct_periods": false,
+    "correct_periods": true,
     "timings_ms": [
-      18.55420001083985,
-      18.27429997501895,
-      19.50110000325367
+      20.17179998802021,
+      19.208199984859675,
+      19.145900034345686
     ],
     "stages_ms": {
-      "retrieval": 19.38700000755489,
+      "retrieval": 19.041999999899417,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -2183,12 +2198,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      18.037400033790618,
-      18.268599989823997,
-      18.015699984971434
+      20.277899981010705,
+      17.803399998228997,
+      17.69159996183589
     ],
     "stages_ms": {
-      "retrieval": 17.894399992655963,
+      "retrieval": 17.57800002815202,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -2254,12 +2269,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      17.755300039425492,
-      17.398199997842312,
-      16.74629998160526
+      17.86800002446398,
+      16.565099998842925,
+      16.72569999936968
     ],
     "stages_ms": {
-      "retrieval": 16.636100015603006,
+      "retrieval": 16.634900006465614,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -2325,12 +2340,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      18.06660002330318,
-      17.990099964663386,
-      19.301499996799976
+      19.34240001719445,
+      20.614200038835406,
+      15.89449995663017
     ],
     "stages_ms": {
-      "retrieval": 19.208599987905473,
+      "retrieval": 15.76730003580451,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -2396,12 +2411,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      16.633300052490085,
-      15.163800038862973,
-      15.855300007387996
+      16.459500009659678,
+      16.45900000585243,
+      15.666800027247518
     ],
     "stages_ms": {
-      "retrieval": 15.771500009577721,
+      "retrieval": 15.573800017591566,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -2467,12 +2482,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      17.874800018034875,
-      19.714599999133497,
-      18.012799962889403
+      21.77079999819398,
+      18.156200007069856,
+      17.212299979291856
     ],
     "stages_ms": {
-      "retrieval": 17.927799955941737,
+      "retrieval": 17.115199996624142,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -2521,24 +2536,29 @@
         "REM-GL-020@1/N1"
       ]
     ],
-    "citations": [],
-    "answer": "2025-12-31: insufficient supporting evidence in the selected scope.",
-    "status": "insufficient evidence",
+    "citations": [
+      [
+        "2025-12-31",
+        "EXP-UK-005@1/F1"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] The evening meal allowance is GBP 28 per traveller. Alcohol is excluded.",
+    "status": "answered",
     "recall": 1.0,
     "mrr": 1.0,
     "all_found": 1,
-    "facts": false,
-    "support": false,
+    "facts": true,
+    "support": true,
     "ids_resolve": true,
     "eligible": true,
-    "correct_periods": false,
+    "correct_periods": true,
     "timings_ms": [
-      21.088299981784075,
-      18.41509999940172,
-      20.457500009797513
+      17.02520000981167,
+      21.549299999605864,
+      18.457499973010272
     ],
     "stages_ms": {
-      "retrieval": 20.365100004710257,
+      "retrieval": 18.344300042372197,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -2604,12 +2624,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      15.61459997901693,
-      15.951599983964115,
-      16.170700022485107
+      16.564599995035678,
+      15.66779997665435,
+      16.000700008589774
     ],
     "stages_ms": {
-      "retrieval": 16.08729996951297,
+      "retrieval": 15.918599965516478,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -2675,12 +2695,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      15.995100024156272,
-      16.19250001385808,
-      15.880799968726933
+      15.432199987117201,
+      15.319099999032915,
+      16.58220001263544
     ],
     "stages_ms": {
-      "retrieval": 15.79400000628084,
+      "retrieval": 16.49629999883473,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -2746,12 +2766,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      19.92300001438707,
-      18.52890005102381,
-      17.32119999360293
+      16.362200025469065,
+      17.477600020356476,
+      17.17040000949055
     ],
     "stages_ms": {
-      "retrieval": 17.221299989614636,
+      "retrieval": 17.071599955670536,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -2817,12 +2837,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      18.01050000358373,
-      16.23529999051243,
-      16.17610000539571
+      15.14189998852089,
+      16.132100019603968,
+      15.621399972587824
     ],
     "stages_ms": {
-      "retrieval": 16.090199991595,
+      "retrieval": 15.508200041949749,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -2877,12 +2897,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      15.550300013273954,
-      16.282199998386204,
-      16.458099998999387
+      15.033700037747622,
+      17.034899967256933,
+      14.973899989854544
     ],
     "stages_ms": {
-      "retrieval": 16.37600001413375,
+      "retrieval": 14.881899987813085,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -2937,12 +2957,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      16.901800001505762,
-      19.229299970902503,
-      19.24290001625195
+      15.368999971542507,
+      16.319499991368502,
+      14.63530003093183
     ],
     "stages_ms": {
-      "retrieval": 19.15110001573339,
+      "retrieval": 14.557400019839406,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -2997,12 +3017,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      19.664899969939142,
-      17.27720000781119,
-      18.01170001272112
+      16.333799983840436,
+      16.428500006441027,
+      15.405100013595074
     ],
     "stages_ms": {
-      "retrieval": 17.920400016009808,
+      "retrieval": 15.286799985915422,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -3057,12 +3077,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      16.987800016067922,
-      17.747199977748096,
-      18.29009997891262
+      16.35990000795573,
+      14.953600009903312,
+      16.063000017311424
     ],
     "stages_ms": {
-      "retrieval": 18.168000038713217,
+      "retrieval": 15.96859999699518,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -3117,12 +3137,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      17.432200023904443,
-      16.703300003428012,
-      17.55839999532327
+      16.842300014104694,
+      14.862799958791584,
+      15.73460001964122
     ],
     "stages_ms": {
-      "retrieval": 17.472999985329807,
+      "retrieval": 15.647699998226017,
       "reranking": 0.0,
       "generation": 0.0
     },
@@ -3177,12 +3197,12 @@
     "eligible": true,
     "correct_periods": true,
     "timings_ms": [
-      16.28590002655983,
-      15.512000012677163,
-      16.408000024966896
+      25.549600017257035,
+      22.098600049503148,
+      32.456700049806386
     ],
     "stages_ms": {
-      "retrieval": 16.3318999693729,
+      "retrieval": 32.20170002896339,
       "reranking": 0.0,
       "generation": 0.0
     },

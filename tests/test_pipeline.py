@@ -308,3 +308,42 @@ def test_equipment_expense_vocabulary(item, excerpt, accepted):
         heading="Equipment allowance", excerpt=excerpt, dense_rank=1, dense_cosine=0.90
     )
     assert answer_module.sufficient(f"Can I expense {item}?", clause) is accepted
+
+
+@pytest.mark.parametrize(
+    ("excerpt", "rank", "accepted"),
+    [
+        ("Obtain an invoice from the registered supplier.", 1, True),
+        ("Obtain a signature. File the invoice.", 1, False),
+        ("Obtain a signature from the registered supplier.", 1, False),
+        ("You must obtain a signature.", 1, False),
+        ("Obtain an invoice from the registered supplier.", 2, False),
+    ],
+)
+def test_development_body_paraphrase(excerpt, rank, accepted):
+    clause = dict(
+        heading="Registration", excerpt=excerpt, dense_rank=rank, dense_cosine=0.3
+    )
+    assert answer_module.sufficient("Must we solicit an invoice?", clause) is accepted
+
+
+def test_policy_glossary_boundaries():
+    assert answer_module.terms("PO") == answer_module.terms("purchase orders")
+    assert answer_module.terms("supper") == answer_module.terms("evening meal")
+    assert answer_module.terms("supper").isdisjoint(answer_module.terms("breakfast"))
+
+
+@pytest.mark.models
+def test_dense_known_paraphrases_and_parking(repo):
+    ingest(*repo, dense=True)
+    cases = {case["id"]: case for case in CASES}
+    for case_id in ("Q26", "Q28", "Q30", "Q36", "Q43", "Q44"):
+        case = cases[case_id]
+        a = ask(repo[1], case["question"], mode="dense")
+        assert a.status == ("answered" if case["gold"] else "insufficient evidence"), (
+            case_id
+        )
+        assert [
+            (c.date, f"{c.policy_id}@{c.version}/{c.section}") for c in a.citations
+        ] == [(g["date"], g["id"]) for g in case["gold"]], case_id
+        assert all(g["fact"] in a.text for g in case["gold"]), case_id

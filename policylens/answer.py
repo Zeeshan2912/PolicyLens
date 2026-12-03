@@ -28,6 +28,13 @@ ALIASES = {
     "carrying": "carryover",
     "rollover": "carryover",
     "unused": "carryover",
+    "ill": "sick",
+    "bid": "quote",
+    "bids": "quote",
+    "quotes": "quote",
+    "solicit": "obtain",
+    "po": "purchase_order",
+    "supper": "evening_meal",
 }
 STOP = set(
     "a an the for is on of what was in from can to my i am as how much could do we per within between did and it while at are be apply does this me with trip work claim policy allowance limit cap domestic booking india uk global permanent contractor employees version date".split()
@@ -41,6 +48,10 @@ ITEM_PHRASES = {
     ("guest", "rooms"): "hotel",
     ("external", "display"): "monitor",
     ("external", "displays"): "monitor",
+    ("purchase", "order"): "purchase_order",
+    ("purchase", "orders"): "purchase_order",
+    ("evening", "meal"): "evening_meal",
+    ("evening", "meals"): "evening_meal",
 }
 
 
@@ -73,6 +84,9 @@ PASSIVE_EXPENSE = re.compile(
 )
 GENERIC_COST = set(
     "the an a my our for cost costs fee fees charge charges cash service allowance reimbursement reimbursed".split()
+)
+BODY_FILLER = set(
+    "should must may will would need needs needed required please get gets long many have has their when which".split()
 )
 
 
@@ -108,7 +122,18 @@ def sufficient(question, c):
     if c.get("dense_rank") == 1 and c.get("dense_cosine", 0) >= 0.45:
         return True
     anchor = heading & q
-    return bool(anchor and (len(q & (heading | body)) >= 2 or heading <= q))
+    if anchor and (len(q & (heading | body)) >= 2 or heading <= q):
+        return True
+    # A low-scoring paraphrase can still name two facts from one rule sentence.
+    # Require a normalized synonym plus independent lexical corroboration.
+    if c.get("dense_rank") != 1:
+        return False
+    normalized = {ALIASES[t] for t in tokens(question) if t in ALIASES}
+    for sentence in re.split(r"[.!?]", c["excerpt"]):
+        shared = (q & terms(sentence)) - BODY_FILLER
+        if len(shared) >= 2 and shared & normalized:
+            return True
+    return False
 
 
 class Citation(BaseModel):
