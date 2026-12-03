@@ -263,6 +263,8 @@ def test_real_generation(repo, monkeypatch, case):
     [
         ("Can I expense laundry at my hotel in India?", None),
         ("Does the hotel booking include dry cleaning?", None),
+        ("Can I expense guest rooms in India?", "TRV-IN-014@2/H2"),
+        ("Can I expense guest room upgrades in India?", None),
         ("What do I file if I misplaced my proof of purchase?", "EXP-GL-021@1/E2"),
         (
             "Which paperwork lets a new supplier send their first bill?",
@@ -290,3 +292,19 @@ def test_explicit_expense_requires_its_own_evidence():
     assert answer_module.sufficient(
         question, dict(clause, excerpt="Hotel bookings include dry cleaning.")
     )
+
+
+@pytest.mark.parametrize(
+    ("item", "excerpt", "accepted"),
+    [
+        ("external displays", "The monitor allowance is USD 200.", True),
+        ("monitors", "The external-display allowance is USD 200.", True),
+        ("display", "The monitor allowance is USD 200.", False),
+        ("external display cables", "The monitor allowance is USD 200.", False),
+    ],
+)
+def test_equipment_expense_vocabulary(item, excerpt, accepted):
+    clause = dict(
+        heading="Equipment allowance", excerpt=excerpt, dense_rank=1, dense_cosine=0.90
+    )
+    assert answer_module.sufficient(f"Can I expense {item}?", clause) is accepted

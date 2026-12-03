@@ -15,12 +15,12 @@
   "summary": {
     "all": {
       "extractive": {
-        "required_facts": "31/36",
-        "exact_sources": "31/36",
-        "supported_facts": "31/36",
-        "resolved_citations": "35/35",
+        "required_facts": "32/36",
+        "exact_sources": "32/36",
+        "supported_facts": "32/36",
+        "resolved_citations": "36/36",
         "declined_unanswerable": "10/10",
-        "declined_answerable": "5/36",
+        "declined_answerable": "4/36",
         "calls": 0,
         "genuine": 0,
         "fallbacks": 0,
@@ -31,22 +31,22 @@
         "generation_ms_calls_p50_p95": null
       },
       "ollama": {
-        "required_facts": "30/36",
-        "exact_sources": "31/36",
-        "supported_facts": "30/36",
-        "resolved_citations": "35/35",
+        "required_facts": "31/36",
+        "exact_sources": "32/36",
+        "supported_facts": "31/36",
+        "resolved_citations": "36/36",
         "declined_unanswerable": "10/10",
-        "declined_answerable": "5/36",
-        "calls": 31,
-        "genuine": 31,
+        "declined_answerable": "4/36",
+        "calls": 32,
+        "genuine": 32,
         "fallbacks": 0,
         "generation_ms_all_p50_p95": [
-          585.6,
-          1682.7
+          594.2,
+          1154.3
         ],
         "generation_ms_calls_p50_p95": [
-          661.8,
-          1946.3
+          645.7,
+          1331.8
         ]
       }
     },
@@ -78,23 +78,23 @@
         "genuine": 16,
         "fallbacks": 0,
         "generation_ms_all_p50_p95": [
-          654.2,
-          2134.1
+          624.7,
+          1494.4
         ],
         "generation_ms_calls_p50_p95": [
-          697.3,
-          2244.4
+          675.8,
+          1550.9
         ]
       }
     },
     "held": {
       "extractive": {
-        "required_facts": "15/20",
-        "exact_sources": "15/20",
-        "supported_facts": "15/20",
-        "resolved_citations": "17/17",
+        "required_facts": "16/20",
+        "exact_sources": "16/20",
+        "supported_facts": "16/20",
+        "resolved_citations": "18/18",
         "declined_unanswerable": "6/6",
-        "declined_answerable": "5/20",
+        "declined_answerable": "4/20",
         "calls": 0,
         "genuine": 0,
         "fallbacks": 0,
@@ -105,22 +105,22 @@
         "generation_ms_calls_p50_p95": null
       },
       "ollama": {
-        "required_facts": "14/20",
-        "exact_sources": "15/20",
-        "supported_facts": "14/20",
-        "resolved_citations": "17/17",
+        "required_facts": "15/20",
+        "exact_sources": "16/20",
+        "supported_facts": "15/20",
+        "resolved_citations": "18/18",
         "declined_unanswerable": "6/6",
-        "declined_answerable": "5/20",
-        "calls": 15,
-        "genuine": 15,
+        "declined_answerable": "4/20",
+        "calls": 16,
+        "genuine": 16,
         "fallbacks": 0,
         "generation_ms_all_p50_p95": [
-          502.1,
-          1024.6
+          520.9,
+          941.9
         ],
         "generation_ms_calls_p50_p95": [
-          620.0,
-          1157.8
+          614.3,
+          1042.1
         ]
       }
     }
@@ -188,7 +188,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 9925.065399962477,
+            "retrieval": 9157.57300000405,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -229,9 +229,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 9925.065399962477,
+            "retrieval": 9157.57300000405,
             "reranking": 0.0,
-            "generation": 2657.988299964927
+            "generation": 518.6693000141531
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -306,7 +306,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 20.24600002914667,
+            "retrieval": 19.757499976549298,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -347,9 +347,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 20.24600002914667,
+            "retrieval": 19.757499976549298,
             "reranking": 0.0,
-            "generation": 719.3606999935582
+            "generation": 795.6587999942712
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -424,7 +424,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.64489997085184,
+            "retrieval": 22.292799956630915,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -465,9 +465,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.64489997085184,
+            "retrieval": 22.292799956630915,
             "reranking": 0.0,
-            "generation": 1037.0520000578836
+            "generation": 667.2593000112101
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -542,7 +542,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 24.245799984782934,
+            "retrieval": 20.44329995987937,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -583,9 +583,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 24.245799984782934,
+            "retrieval": 20.44329995987937,
             "reranking": 0.0,
-            "generation": 744.6314999833703
+            "generation": 851.4118000166491
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -677,7 +677,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 28.489199990872294,
+            "retrieval": 26.76220005378127,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -731,9 +731,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 28.489199990872294,
+            "retrieval": 26.76220005378127,
             "reranking": 0.0,
-            "generation": 2106.5548000042327
+            "generation": 1480.3194999694824
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -826,7 +826,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 32.227299991063774,
+            "retrieval": 22.58569997502491,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -880,9 +880,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 32.227299991063774,
+            "retrieval": 22.58569997502491,
             "reranking": 0.0,
-            "generation": 1786.0023000393994
+            "generation": 1762.599399953615
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -940,7 +940,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 22.64650003053248,
+            "retrieval": 20.10109997354448,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -967,7 +967,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 22.64650003053248,
+            "retrieval": 20.10109997354448,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1024,7 +1024,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 20.7689999951981,
+            "retrieval": 19.167099962942302,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1051,7 +1051,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 20.7689999951981,
+            "retrieval": 19.167099962942302,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1126,7 +1126,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.315000009257346,
+            "retrieval": 17.392000008840114,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1167,9 +1167,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.315000009257346,
+            "retrieval": 17.392000008840114,
             "reranking": 0.0,
-            "generation": 702.2982000489719
+            "generation": 684.368199959863
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -1244,7 +1244,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.656799966469407,
+            "retrieval": 19.337300036568195,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1285,9 +1285,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.656799966469407,
+            "retrieval": 19.337300036568195,
             "reranking": 0.0,
-            "generation": 570.2698000241071
+            "generation": 597.2437000018544
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -1362,7 +1362,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 23.968399967998266,
+            "retrieval": 17.922599974554032,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1403,9 +1403,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 23.968399967998266,
+            "retrieval": 17.922599974554032,
             "reranking": 0.0,
-            "generation": 646.543400012888
+            "generation": 587.136400048621
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -1480,7 +1480,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 24.030799977481365,
+            "retrieval": 17.721100011840463,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1521,9 +1521,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 24.030799977481365,
+            "retrieval": 17.721100011840463,
             "reranking": 0.0,
-            "generation": 568.8231000094675
+            "generation": 521.0668000509031
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -1598,7 +1598,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.491699968464673,
+            "retrieval": 18.577300012111664,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1639,9 +1639,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.491699968464673,
+            "retrieval": 18.577300012111664,
             "reranking": 0.0,
-            "generation": 661.7890999768861
+            "generation": 710.6442000367679
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -1716,7 +1716,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.297500003129244,
+            "retrieval": 23.302100016735494,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1757,9 +1757,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.297500003129244,
+            "retrieval": 23.302100016735494,
             "reranking": 0.0,
-            "generation": 511.7834999691695
+            "generation": 540.6943000270985
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -1834,7 +1834,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.555000006221235,
+            "retrieval": 22.19879999756813,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1875,9 +1875,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.555000006221235,
+            "retrieval": 22.19879999756813,
             "reranking": 0.0,
-            "generation": 692.3012000042945
+            "generation": 815.8081999863498
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -1952,7 +1952,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 23.78709998447448,
+            "retrieval": 18.815399962477386,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1993,9 +1993,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 23.78709998447448,
+            "retrieval": 18.815399962477386,
             "reranking": 0.0,
-            "generation": 612.2193000046536
+            "generation": 606.7959999782033
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -2070,7 +2070,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.093899987637997,
+            "retrieval": 32.01099997386336,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2111,9 +2111,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.093899987637997,
+            "retrieval": 32.01099997386336,
             "reranking": 0.0,
-            "generation": 710.2000000304542
+            "generation": 983.5339999990538
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -2188,7 +2188,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.94239998748526,
+            "retrieval": 21.467900020070374,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2229,9 +2229,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.94239998748526,
+            "retrieval": 21.467900020070374,
             "reranking": 0.0,
-            "generation": 606.7406000220217
+            "generation": 642.5172000308521
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -2288,7 +2288,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.12020001327619,
+            "retrieval": 19.517900014761835,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2315,7 +2315,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.12020001327619,
+            "retrieval": 19.517900014761835,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2372,7 +2372,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.53469996806234,
+            "retrieval": 19.801300019025803,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2399,7 +2399,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.53469996806234,
+            "retrieval": 19.801300019025803,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2491,7 +2491,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.16469998145476,
+            "retrieval": 17.73800002411008,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2545,9 +2545,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.16469998145476,
+            "retrieval": 17.73800002411008,
             "reranking": 0.0,
-            "generation": 1372.9270999901928
+            "generation": 986.0859999898821
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -2640,7 +2640,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.590499964077026,
+            "retrieval": 25.414599978830665,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2694,9 +2694,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.590499964077026,
+            "retrieval": 25.414599978830665,
             "reranking": 0.0,
-            "generation": 1065.5497999978252
+            "generation": 1210.3152999770828
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -2772,7 +2772,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 24.112800019793212,
+            "retrieval": 25.336399965453893,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2813,9 +2813,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 24.112800019793212,
+            "retrieval": 25.336399965453893,
             "reranking": 0.0,
-            "generation": 763.4119999711402
+            "generation": 593.9121999545023
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -2890,7 +2890,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.245100000873208,
+            "retrieval": 22.824799991212785,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2931,9 +2931,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.245100000873208,
+            "retrieval": 22.824799991212785,
             "reranking": 0.0,
-            "generation": 581.8433000240475
+            "generation": 623.5375999822281
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -3008,7 +3008,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.429399981163442,
+            "retrieval": 23.603799985721707,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3049,9 +3049,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.429399981163442,
+            "retrieval": 23.603799985721707,
             "reranking": 0.0,
-            "generation": 619.9698999989778
+            "generation": 671.4047999703325
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -3114,7 +3114,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 18.279300013091415,
+            "retrieval": 23.19739997619763,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3141,7 +3141,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 18.279300013091415,
+            "retrieval": 23.19739997619763,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3216,7 +3216,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.980499986559153,
+            "retrieval": 26.484799978788942,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3257,9 +3257,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.980499986559153,
+            "retrieval": 26.484799978788942,
             "reranking": 0.0,
-            "generation": 901.7282999702729
+            "generation": 809.1738000512123
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -3322,7 +3322,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 53.51699999300763,
+            "retrieval": 17.083199985790998,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3349,7 +3349,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 53.51699999300763,
+            "retrieval": 17.083199985790998,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3424,7 +3424,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 37.94639999978244,
+            "retrieval": 17.50950003042817,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3465,9 +3465,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 37.94639999978244,
+            "retrieval": 17.50950003042817,
             "reranking": 0.0,
-            "generation": 589.2973999725655
+            "generation": 542.5959000131115
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -3530,7 +3530,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.912399991881102,
+            "retrieval": 20.15739999478683,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3557,7 +3557,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.912399991881102,
+            "retrieval": 20.15739999478683,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3632,7 +3632,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 20.30839998042211,
+            "retrieval": 23.141499958001077,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3673,9 +3673,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 20.30839998042211,
+            "retrieval": 23.141499958001077,
             "reranking": 0.0,
-            "generation": 718.4288999997079
+            "generation": 734.3474000226706
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -3725,8 +3725,8 @@
       ],
       "extractive": {
         "answer": {
-          "text": "2025-12-31: insufficient supporting evidence in the selected scope.",
-          "status": "insufficient evidence",
+          "text": "2025-12-31 [E1] Permanent employees can claim USD 200 toward an external monitor once every 3 years.",
+          "status": "answered",
           "retrieval_mode": "dense",
           "answer_mode": "extractive",
           "dates": [
@@ -3736,26 +3736,40 @@
             "region": null,
             "employee": "permanent"
           },
-          "citations": [],
+          "citations": [
+            {
+              "evidence_id": "E1",
+              "date": "2025-12-31",
+              "policy_id": "REM-GL-011",
+              "version": 1,
+              "section": "W1",
+              "heading": "Monitor allowance",
+              "page": null,
+              "excerpt": "Permanent employees can claim USD 200 toward an external monitor once every 3 years.",
+              "source": "REM-GL-011-v1.md"
+            }
+          ],
           "timings_ms": {
-            "retrieval": 21.015400008764118,
+            "retrieval": 26.693299994803965,
             "reranking": 0.0,
             "generation": 0.0
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
         },
-        "resolved": [],
-        "exact_sources": false,
-        "required_facts": false,
-        "supported_facts": false
+        "resolved": [
+          true
+        ],
+        "exact_sources": true,
+        "required_facts": true,
+        "supported_facts": true
       },
       "ollama": {
         "answer": {
-          "text": "2025-12-31: insufficient supporting evidence in the selected scope.",
-          "status": "insufficient evidence",
+          "text": "2025-12-31 [E1] Permanent employees can claim USD 200 toward an external monitor once every 3 years.",
+          "status": "answered",
           "retrieval_mode": "dense",
-          "answer_mode": "extractive",
+          "answer_mode": "ollama",
           "dates": [
             "2025-12-31"
           ],
@@ -3763,19 +3777,33 @@
             "region": null,
             "employee": "permanent"
           },
-          "citations": [],
+          "citations": [
+            {
+              "evidence_id": "E1",
+              "date": "2025-12-31",
+              "policy_id": "REM-GL-011",
+              "version": 1,
+              "section": "W1",
+              "heading": "Monitor allowance",
+              "page": null,
+              "excerpt": "Permanent employees can claim USD 200 toward an external monitor once every 3 years.",
+              "source": "REM-GL-011-v1.md"
+            }
+          ],
           "timings_ms": {
-            "retrieval": 21.015400008764118,
+            "retrieval": 26.693299994803965,
             "reranking": 0.0,
-            "generation": 0.0
+            "generation": 598.8523000269197
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
         },
-        "resolved": [],
-        "exact_sources": false,
-        "required_facts": false,
-        "supported_facts": false
+        "resolved": [
+          true
+        ],
+        "exact_sources": true,
+        "required_facts": true,
+        "supported_facts": true
       }
     },
     {
@@ -3840,7 +3868,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 20.396400010213256,
+            "retrieval": 18.98529997561127,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3881,9 +3909,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 20.396400010213256,
+            "retrieval": 18.98529997561127,
             "reranking": 0.0,
-            "generation": 739.3440999439918
+            "generation": 722.17239998281
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -3958,7 +3986,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 25.140999990981072,
+            "retrieval": 18.152400036342442,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3999,9 +4027,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 25.140999990981072,
+            "retrieval": 18.152400036342442,
             "reranking": 0.0,
-            "generation": 449.3843999807723
+            "generation": 438.86829999974
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -4076,7 +4104,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.401499969419092,
+            "retrieval": 38.12929999548942,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4117,9 +4145,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.401499969419092,
+            "retrieval": 38.12929999548942,
             "reranking": 0.0,
-            "generation": 610.3342000278644
+            "generation": 648.9534000284038
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -4182,7 +4210,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 18.352099985349923,
+            "retrieval": 21.58860000781715,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4209,7 +4237,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 18.352099985349923,
+            "retrieval": 21.58860000781715,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4284,7 +4312,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 17.620099999476224,
+            "retrieval": 18.475999997463077,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4325,9 +4353,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 17.620099999476224,
+            "retrieval": 18.475999997463077,
             "reranking": 0.0,
-            "generation": 562.9970000009052
+            "generation": 594.417100015562
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -4402,7 +4430,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 18.289699975866824,
+            "retrieval": 18.834699993021786,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4443,9 +4471,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 18.289699975866824,
+            "retrieval": 18.834699993021786,
             "reranking": 0.0,
-            "generation": 536.3441000226885
+            "generation": 499.27690002368763
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -4520,7 +4548,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 24.8581999912858,
+            "retrieval": 21.661999984644353,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4561,9 +4589,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 24.8581999912858,
+            "retrieval": 21.661999984644353,
             "reranking": 0.0,
-            "generation": 661.8221999960952
+            "generation": 605.0562000018544
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -4638,7 +4666,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 24.152499972842634,
+            "retrieval": 20.17659996636212,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4679,9 +4707,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 24.152499972842634,
+            "retrieval": 20.17659996636212,
             "reranking": 0.0,
-            "generation": 467.9009999963455
+            "generation": 472.04210003837943
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -4738,7 +4766,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 18.781699996907264,
+            "retrieval": 18.867800012230873,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4765,7 +4793,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 18.781699996907264,
+            "retrieval": 18.867800012230873,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4822,7 +4850,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 17.86830002674833,
+            "retrieval": 21.586599992588162,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4849,7 +4877,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 17.86830002674833,
+            "retrieval": 21.586599992588162,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4906,7 +4934,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.59729997906834,
+            "retrieval": 19.950499990954995,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4933,7 +4961,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.59729997906834,
+            "retrieval": 19.950499990954995,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4990,7 +5018,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.587400020100176,
+            "retrieval": 19.334600016009063,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -5017,7 +5045,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.587400020100176,
+            "retrieval": 19.334600016009063,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -5074,7 +5102,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 16.643299954012036,
+            "retrieval": 19.832200021483004,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -5101,7 +5129,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 16.643299954012036,
+            "retrieval": 19.832200021483004,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -5158,7 +5186,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 18.505499989259988,
+            "retrieval": 19.008099974598736,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -5185,7 +5213,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 18.505499989259988,
+            "retrieval": 19.008099974598736,
             "reranking": 0.0,
             "generation": 0.0
           },

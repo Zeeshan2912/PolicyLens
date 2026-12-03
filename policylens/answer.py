@@ -34,8 +34,31 @@ STOP = set(
 )
 
 
+# Canonicalize qualified item names before extracting the expense head.
+# A display cable must retain "cable" as its head.
+ITEM_PHRASES = {
+    ("guest", "room"): "hotel",
+    ("guest", "rooms"): "hotel",
+    ("external", "display"): "monitor",
+    ("external", "displays"): "monitor",
+}
+
+
+def canonical_words(text):
+    words = tokens(text)
+    i = 0
+    while i < len(words):
+        phrase = ITEM_PHRASES.get(tuple(words[i : i + 2]))
+        if phrase:
+            yield phrase
+            i += 2
+        else:
+            yield ALIASES.get(words[i], words[i])
+            i += 1
+
+
 def terms(text):
-    return {ALIASES.get(t, t) for t in tokens(text)} - STOP
+    return set(canonical_words(text)) - STOP
 
 
 # Isolate an explicitly requested expense from its location or travel context.
@@ -65,8 +88,8 @@ def expense_topic(question):
             flags=re.I,
         )[0]
         words = [
-            ALIASES.get(word, word)
-            for word in tokens(item)
+            word
+            for word in canonical_words(item)
             if word not in GENERIC_COST and word not in STOP
         ]
         if words:
