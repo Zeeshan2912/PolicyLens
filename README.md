@@ -92,7 +92,7 @@ ollama pull qwen2.5:0.5b
 .\.venv\Scripts\python.exe -m pytest -q -s -m generation
 ```
 
-Select **ollama** in the UI. Generation sends the question and selected dated excerpts with request-local evidence IDs to the fixed loopback chat endpoint. No tools are exposed. The response schema requires one claim per supplied ID. Unknown, missing or repeated IDs and new numeric literals trigger a labelled extractive fallback. A missing model, refused connection, invalid JSON or 45-second timeout also yields a warning and generation timing. Valid identifiers and numbers alone cannot prove semantic support. The benchmark measures extractive answers. The live generation tests below cover the four published demo questions separately.
+Select **ollama** in the UI. Generation sends the question and selected dated excerpts with request-local evidence IDs to the fixed loopback chat endpoint. No tools are exposed. The response schema requires one claim per supplied ID. Unknown, missing or repeated IDs and new numeric literals trigger a labelled extractive fallback. A missing model, refused connection, invalid JSON or 45-second timeout also yields a warning and generation timing. Valid identifiers and numbers alone cannot prove semantic support. The retrieval benchmark uses extractive answers. The paired dense benchmark below evaluates both answer modes on all 46 questions.
 
 ### Models and offline operation
 
@@ -126,6 +126,23 @@ Recall@5 is the mean fraction of required dated clauses found per answerable que
 
 **Failure diagnosis.** For Q26, “My dependent is ill. How long can I take off?”, all four methods put the correct caregiver-leave clause first. The heading gate still declined the question. For Q44, the India hotel cap was a real, resolvable citation for a valet-parking question, but its excerpt contained no parking rule. These two errors call for evaluating evidence sufficiency separately from ranking. The held-out results are preserved with both failures.
 
+### Dense retrieval with Ollama versus extractive answers
+
+On 3 December 2026, each of the 46 frozen queries ran once through dense retrieval. Both answer modes received the identical dated top-five result from the same index snapshot. Ollama 0.40.19 used `qwen2.5:0.5b` on CPU, temperature 0, seed 42. The shared evidence gate ran before either answer mode. [Paired answers, source excerpts, model digest, timings and split summaries](reports/dense-generation.json)
+
+- **Answer quality.** Extractive answers contained every required fact with the correct dated citation on **30/36** answerable queries. Ollama did so on **29/36**. Both scored **16/16** on development. On held-out queries the scores were **14/20** extractive and **13/20** Ollama. All four two-date comparisons retained both required facts and citations in each mode.
+- **Citation support.** Both modes cited the exact labelled sections on **30/36** answerable queries. All **36/36** emitted citations in each mode resolved to the ranked source, excerpt, filename and page. The supported-fact score additionally requires the labelled fact string in both the excerpt and the answer line for that date and evidence ID. It checks the labelled facts only.
+- **Abstention.** Both modes declined **8/10** unanswerable queries and **6/36** answerable queries. Ollama made **32** model calls with **zero fallbacks**. Q43 and Q44 both received an India hotel cap in response to a parking question. The hotel clause was genuine but provided no parking rule.
+- **Generation latency.** For the 32 calls, Ollama took **685.4 ms p50** and **1,862.0 ms p95**. Across all 46 requests, including the 14 zero-time abstentions, the figures were **610.8 ms** and **1,639.6 ms**. Extractive generation was **0 ms** for all 46. These are client-side generation and validation times from one sequential pass, including the first call. They exclude retrieval and are not end-to-end request times.
+
+**What changed in the answers?** On Q34, the contractor monitor question, Ollama returned “Contractor monitor allowance is unavailable.” The cited clause says that the *cash* allowance is unavailable and that borrowing a monitor requires sponsor approval. Extractive mode retained both details. The frozen label requires “sponsor approval,” so Ollama lost one point despite retrieving and citing the correct clause. Q29 illustrates a limit of that score: Ollama preserved “3 written quotes” and earned credit while omitting the source’s “above USD 5,000” condition.
+
+With the dense index built and the local Ollama model pulled, reproduce the paired run from the repository root:
+
+```powershell
+.\.venv\Scripts\python.exe -m benchmark.compare_answers
+```
+
 ### Verification record
 
 The reference run used Windows and Python 3.11.13 with CPU models. All 23 fast tests passed. One dedicated integration test exercised real dense, hybrid and cross-encoder inference and passed. The Streamlit AppTest smoke exercised the four acceptance questions and rendered ten passages across a real HTTP BM25/dense comparison. The source endpoint returned the indexed PDF bytes and both original PDF pages were visually inspected. Tests use a simulated encoder interruption, unavailable generator and invented citation for failure injection. No simulated scores appear in the benchmark. The real Ollama smoke passed on the installed Windows service on 3 December 2026.
@@ -139,5 +156,5 @@ The reference run used Windows and Python 3.11.13 with CPU models. All 23 fast t
 
 The live suite reported **4 passed in 6.43 s**. Each generation time above is one client-side observation covering the local model request and validation. In the earlier August-only run, the first request after restarting the service took 3,498 ms and its immediate repeat took 651 ms. Reproduce the four cases with `.\.venv\Scripts\python.exe -m pytest -q -s -m generation`.
 
-During setup the automatic GPU path returned an incomplete JSON response on this machine. PolicyLens now requests CPU inference and checks Ollama's completion flag. An early CPU run echoed the question with a valid evidence ID. A shorter prompt with the dated excerpt and an explicit claim format produced the verified answer. The four live cases exercise the public demo. The separate 46-question benchmark measures extractive answers.
+During setup the automatic GPU path returned an incomplete JSON response on this machine. PolicyLens now requests CPU inference and checks Ollama's completion flag. An early CPU run echoed the question with a valid evidence ID. A shorter prompt with the dated excerpt and an explicit claim format produced the verified answer. The four live cases exercise the public demo. The paired benchmark above extends this check to all 46 questions with dense retrieval.
 
