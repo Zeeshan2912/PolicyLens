@@ -85,14 +85,14 @@ BM25 tokenizes lowercase alphanumeric terms and computes eligible-pool statistic
 
 Extractive mode quotes one sufficient source per requested date and normalizes whitespace. The first qualifying top-five hit wins. The gate requires a normalized heading anchor plus a second matching heading/body term, or coverage of the whole nonempty normalized heading. Stop words suppress generic claims vocabulary. A small domain synonym map covers terms such as room/hotel. The development run exposed a missed vendor registration answer, prompting a vendor/supplier alias before held-out evaluation. The gate can reject strong semantic matches and accept an irrelevant question about the same topic.
 
-Ollama is optional. With Ollama installed and its local service running, use the following commands. If it is installed but stopped, launch `ollama serve` in another terminal first.
+On Windows, install Ollama with `winget install --id Ollama.Ollama --exact` and open a new PowerShell in the repository root. If the local service is stopped, run `ollama serve` in another terminal. Pull the model once, then run the live test with output enabled to see each dated answer or abstention and its generation time.
 
 ```powershell
 ollama pull qwen2.5:0.5b
-.\.venv\Scripts\python.exe -m pytest -q -m generation
+.\.venv\Scripts\python.exe -m pytest -q -s -m generation
 ```
 
-Select **ollama** in the UI. Generation sends the question and selected dated excerpts with request-local evidence IDs to the fixed loopback chat endpoint. No tools are exposed. The response schema requires one claim per supplied ID. Unknown, missing or repeated IDs and new numeric literals trigger a labelled extractive fallback. A missing model, refused connection, invalid JSON or 45-second timeout also yields a warning and generation timing. Valid identifiers and numbers alone cannot prove semantic support. The benchmark measures extractive answers. Live generation quality and latency remain unmeasured here.
+Select **ollama** in the UI. Generation sends the question and selected dated excerpts with request-local evidence IDs to the fixed loopback chat endpoint. No tools are exposed. The response schema requires one claim per supplied ID. Unknown, missing or repeated IDs and new numeric literals trigger a labelled extractive fallback. A missing model, refused connection, invalid JSON or 45-second timeout also yields a warning and generation timing. Valid identifiers and numbers alone cannot prove semantic support. The benchmark measures extractive answers. The live generation tests below cover the four published demo questions separately.
 
 ### Models and offline operation
 
@@ -128,5 +128,16 @@ Recall@5 is the mean fraction of required dated clauses found per answerable que
 
 ### Verification record
 
-The reference run used Windows and Python 3.11.13 with CPU models. All 23 fast tests passed. One dedicated integration test exercised real dense, hybrid and cross-encoder inference and passed. The Streamlit AppTest smoke exercised the four acceptance questions and rendered ten passages across a real HTTP BM25/dense comparison. The source endpoint returned the indexed PDF bytes and both original PDF pages were visually inspected. Tests use a simulated encoder interruption, unavailable generator and invented citation for failure injection. No simulated scores appear in the benchmark. The real Ollama smoke was attempted and failed with WinError 10061 because no server was listening. Its fallback was visible. Run the generation command above to verify a local installation.
+The reference run used Windows and Python 3.11.13 with CPU models. All 23 fast tests passed. One dedicated integration test exercised real dense, hybrid and cross-encoder inference and passed. The Streamlit AppTest smoke exercised the four acceptance questions and rendered ten passages across a real HTTP BM25/dense comparison. The source endpoint returned the indexed PDF bytes and both original PDF pages were visually inspected. Tests use a simulated encoder interruption, unavailable generator and invented citation for failure injection. No simulated scores appear in the benchmark. The real Ollama smoke passed on the installed Windows service on 3 December 2026.
+
+**Four-question Ollama demo.** On 3 December 2026, all four published questions passed through the FastAPI answer route with BM25 retrieval and Ollama selected. The Windows service ran Ollama 0.40.19 and `qwen2.5:0.5b` on CPU (model digest `a8b0c51577010a279d933d14c2a8ab4b268079d44c5c8830c0a93900f1827c67`). The three hotel answers reported `answer_mode=ollama` and no fallback warning.
+
+- **A · 15 July booking.** INR 4,000 per night. E1 cited TRV-IN-014 v1, §H2. Generation took 2,355 ms.
+- **B · 15 August booking, paraphrased.** INR 5,000 per night. E1 cited TRV-IN-014 v2, §H2, PDF page 1. Generation took 906 ms.
+- **C · Compare July and August.** The generated July line paired 2025-07-15 and INR 4,000 per night with E1. The August line paired 2025-08-15 and INR 5,000 per night with E2. The test opened both snapshot-specific source links and matched each cited excerpt to its own H2 clause. Generation took 1,942 ms. [E1 · July Markdown](demo/TRV-IN-014-v1.md) · [E2 · August PDF, page 1](demo/TRV-IN-014-v2.pdf#page=1)
+- **D · Pet-sitting.** The response was “2025-12-31: insufficient supporting evidence in the selected scope.” The evidence gate returned zero citations and made no model call (0 ms generation). It made no determination about eligibility for reimbursement.
+
+The live suite reported **4 passed in 6.43 s**. Each generation time above is one client-side observation covering the local model request and validation. In the earlier August-only run, the first request after restarting the service took 3,498 ms and its immediate repeat took 651 ms. Reproduce the four cases with `.\.venv\Scripts\python.exe -m pytest -q -s -m generation`.
+
+During setup the automatic GPU path returned an incomplete JSON response on this machine. PolicyLens now requests CPU inference and checks Ollama's completion flag. An early CPU run echoed the question with a valid evidence ID. A shorter prompt with the dated excerpt and an explicit claim format produced the verified answer. The four live cases exercise the public demo. The separate 46-question benchmark measures extractive answers.
 

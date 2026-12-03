@@ -1,10 +1,12 @@
 import importlib
 import json
+from io import BytesIO
 import shutil
 from pathlib import Path
 
 import pytest
 from fastapi.testclient import TestClient
+from pypdf import PdfReader
 
 from benchmark.run import retrieval_metrics
 from policylens.answer import Claim, answer, validate_claims
@@ -189,7 +191,68 @@ def test_real_models(repo):
 
 
 @pytest.mark.generation
-def test_real_generation(repo):
-    a = ask(repo[1], CASES[2]["question"], answer_mode="ollama")
-    assert a.answer_mode == "ollama", a.warning
-    assert "5,000" in a.text and a.citations[0].evidence_id in a.text
+@pytest.mark.parametrize(
+    "case", [CASES[i] for i in (0, 2, 4, 6)], ids=lambda c: c["id"]
+)
+def test_real_generation(repo, monkeypatch, case):
+    monkeypatch.setattr("policylens.api.DB", repo[1])
+    monkeypatch.setattr("policylens.search.read", lambda db: read(repo[1]))
+    if not case["gold"]:
+
+        def unexpected_generation(*args):
+            pytest.fail("Abstention invoked Ollama")
+
+        monkeypatch.setattr(answer_module, "generate", unexpected_generation)
+
+    client = TestClient(app)
+    response = client.post(
+        "/answer",
+        json={"question": case["question"], "mode": "bm25", "answer_mode": "ollama"},
+    )
+    response.raise_for_status()
+    result = response.json()
+    print(case["id"], result["text"], f"({result['timings_ms']['generation']:.0f} ms)")
+    assert result["warning"] is None
+    if not case["gold"]:
+        assert result["status"] == "insufficient evidence"
+        assert (
+            result["text"]
+            == "2025-12-31: insufficient supporting evidence in the selected scope."
+        )
+        assert result["citations"] == [] and result["timings_ms"]["generation"] == 0
+        return
+
+    assert result["answer_mode"] == "ollama" and result["status"] == "answered"
+    assert result["dates"] == [g["date"] for g in case["gold"]]
+    lines = result["text"].splitlines()
+    ids = set()
+    for citation, gold in zip(result["citations"], case["gold"], strict=True):
+        assert citation["date"] == gold["date"]
+        assert (
+            f"{citation['policy_id']}@{citation['version']}/{citation['section']}"
+            == gold["id"]
+        )
+        eid = citation["evidence_id"]
+        assert eid not in ids
+        ids.add(eid)
+        (claim,) = [
+            line for line in lines if line.startswith(f"{gold['date']} [{eid}] ")
+        ]
+        assert gold["fact"] in claim and "night" in claim.lower()
+        source = citation["source"]
+        page = citation["page"]
+        assert (source, page) == (
+            ("TRV-IN-014-v1.md", None)
+            if citation["version"] == 1
+            else ("TRV-IN-014-v2.pdf", 1)
+        )
+        raw = client.get(f"/source/{result['snapshot']}/{source}")
+        raw.raise_for_status()
+        text = (
+            PdfReader(BytesIO(raw.content)).pages[page - 1].extract_text()
+            if page
+            else raw.text
+        )
+        assert "H2 Hotel accommodation" in text
+        assert gold["fact"] in citation["excerpt"]
+        assert citation["excerpt"] in " ".join(text.split())
