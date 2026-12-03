@@ -1,0 +1,606 @@
+[
+  {
+    "id": "Q01",
+    "split": "dev",
+    "group": "india-hotel-july",
+    "type": "historical",
+    "question": "What was the nightly hotel cap for an India domestic booking on 15 July 2025?",
+    "gold": [
+      {
+        "id": "TRV-IN-014@1/H2",
+        "date": "2025-07-15",
+        "fact": "INR 4,000"
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "split": "dev",
+    "group": "india-hotel-july",
+    "type": "historical",
+    "question": "How much could I spend on a room in India on July 15, 2025?",
+    "gold": [
+      {
+        "id": "TRV-IN-014@1/H2",
+        "date": "2025-07-15",
+        "fact": "INR 4,000"
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "split": "dev",
+    "group": "india-hotel-aug",
+    "type": "paraphrase",
+    "question": "I booked a room for a work trip within India on 15 August 2025. How much per night could I claim?",
+    "gold": [
+      {
+        "id": "TRV-IN-014@2/H2",
+        "date": "2025-08-15",
+        "fact": "INR 5,000"
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "split": "dev",
+    "group": "india-hotel-aug",
+    "type": "paraphrase",
+    "question": "On 2025-08-15 what was the Indian lodging limit?",
+    "gold": [
+      {
+        "id": "TRV-IN-014@2/H2",
+        "date": "2025-08-15",
+        "fact": "INR 5,000"
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "split": "dev",
+    "group": "india-hotel-comparison",
+    "type": "comparison",
+    "question": "How did the India domestic hotel cap change between 15 July and 15 August 2025?",
+    "gold": [
+      {
+        "id": "TRV-IN-014@1/H2",
+        "date": "2025-07-15",
+        "fact": "INR 4,000"
+      },
+      {
+        "id": "TRV-IN-014@2/H2",
+        "date": "2025-08-15",
+        "fact": "INR 5,000"
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "split": "dev",
+    "group": "india-hotel-comparison",
+    "type": "comparison",
+    "question": "Compare Indian hotel reimbursement on 2025-07-15 and 2025-08-15.",
+    "gold": [
+      {
+        "id": "TRV-IN-014@1/H2",
+        "date": "2025-07-15",
+        "fact": "INR 4,000"
+      },
+      {
+        "id": "TRV-IN-014@2/H2",
+        "date": "2025-08-15",
+        "fact": "INR 5,000"
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "split": "dev",
+    "group": "pet-care",
+    "type": "unanswerable",
+    "question": "Can I claim a pet-sitting allowance while travelling?",
+    "gold": []
+  },
+  {
+    "id": "Q08",
+    "split": "dev",
+    "group": "pet-care",
+    "type": "unanswerable",
+    "question": "Will the company pay for a kennel while I am away?",
+    "gold": []
+  },
+  {
+    "id": "Q09",
+    "split": "dev",
+    "group": "filing",
+    "type": "exact",
+    "question": "EXP-GL-021 expense filing deadline?",
+    "gold": [
+      {
+        "id": "EXP-GL-021@1/E1",
+        "date": "2025-12-31",
+        "fact": "30 calendar days"
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "split": "dev",
+    "group": "filing",
+    "type": "exact",
+    "question": "When must I submit an expense report?",
+    "gold": [
+      {
+        "id": "EXP-GL-021@1/E1",
+        "date": "2025-12-31",
+        "fact": "30 calendar days"
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "split": "dev",
+    "group": "lost",
+    "type": "paraphrase",
+    "question": "What paperwork replaces lost receipts?",
+    "gold": [
+      {
+        "id": "EXP-GL-021@1/E2",
+        "date": "2025-12-31",
+        "fact": "signed missing-receipt declaration"
+      }
+    ]
+  },
+  {
+    "id": "Q12",
+    "split": "dev",
+    "group": "lost",
+    "type": "paraphrase",
+    "question": "I lost the original receipt. What must I attach?",
+    "gold": [
+      {
+        "id": "EXP-GL-021@1/E2",
+        "date": "2025-12-31",
+        "fact": "signed missing-receipt declaration"
+      }
+    ]
+  },
+  {
+    "id": "Q13",
+    "split": "dev",
+    "group": "vendor",
+    "type": "exact",
+    "question": "Which supplier registration form does PRC-GL-018 require?",
+    "gold": [
+      {
+        "id": "PRC-GL-018@1/V1",
+        "date": "2025-12-31",
+        "fact": "VND-7"
+      }
+    ]
+  },
+  {
+    "id": "Q14",
+    "split": "dev",
+    "group": "vendor",
+    "type": "exact",
+    "question": "What do new vendors submit before their first invoice?",
+    "gold": [
+      {
+        "id": "PRC-GL-018@1/V1",
+        "date": "2025-12-31",
+        "fact": "VND-7"
+      }
+    ]
+  },
+  {
+    "id": "Q15",
+    "split": "dev",
+    "group": "mileage",
+    "type": "near-match",
+    "question": "India personal vehicle mileage rate?",
+    "gold": [
+      {
+        "id": "EXP-IN-008@1/M1",
+        "date": "2025-12-31",
+        "fact": "INR 12"
+      }
+    ]
+  },
+  {
+    "id": "Q16",
+    "split": "dev",
+    "group": "mileage",
+    "type": "near-match",
+    "question": "How much is business mileage in a private car?",
+    "gold": [
+      {
+        "id": "EXP-IN-008@1/M1",
+        "date": "2025-12-31",
+        "fact": "INR 12"
+      }
+    ]
+  },
+  {
+    "id": "Q17",
+    "split": "dev",
+    "group": "uk-hotel",
+    "type": "near-match",
+    "question": "What is the UK hotel accommodation cap?",
+    "gold": [
+      {
+        "id": "TRV-UK-009@1/H2",
+        "date": "2025-12-31",
+        "fact": "GBP 145"
+      }
+    ]
+  },
+  {
+    "id": "Q18",
+    "split": "dev",
+    "group": "uk-hotel",
+    "type": "near-match",
+    "question": "How much for a hotel room in the United Kingdom?",
+    "gold": [
+      {
+        "id": "TRV-UK-009@1/H2",
+        "date": "2025-12-31",
+        "fact": "GBP 145"
+      }
+    ]
+  },
+  {
+    "id": "Q19",
+    "split": "dev",
+    "group": "bonus",
+    "type": "unanswerable",
+    "question": "How much is the joining bonus?",
+    "gold": []
+  },
+  {
+    "id": "Q20",
+    "split": "dev",
+    "group": "bonus",
+    "type": "unanswerable",
+    "question": "Is a signing incentive provided?",
+    "gold": []
+  },
+  {
+    "id": "Q21",
+    "split": "held",
+    "group": "carryover",
+    "type": "comparison",
+    "question": "Compare annual leave carryover on 30 June and 1 July 2025.",
+    "gold": [
+      {
+        "id": "LEV-GL-002@1/L1",
+        "date": "2025-06-30",
+        "fact": "5 days"
+      },
+      {
+        "id": "LEV-GL-002@2/L1",
+        "date": "2025-07-01",
+        "fact": "8 days"
+      }
+    ]
+  },
+  {
+    "id": "Q22",
+    "split": "held",
+    "group": "carryover",
+    "type": "comparison",
+    "question": "How did unused annual leave change between 2025-06-30 and 2025-07-01?",
+    "gold": [
+      {
+        "id": "LEV-GL-002@1/L1",
+        "date": "2025-06-30",
+        "fact": "5 days"
+      },
+      {
+        "id": "LEV-GL-002@2/L1",
+        "date": "2025-07-01",
+        "fact": "8 days"
+      }
+    ]
+  },
+  {
+    "id": "Q23",
+    "split": "held",
+    "group": "carryover",
+    "type": "historical",
+    "question": "What was the carryover limit on 1 May 2025?",
+    "gold": [
+      {
+        "id": "LEV-GL-002@1/L1",
+        "date": "2025-05-01",
+        "fact": "5 days"
+      }
+    ]
+  },
+  {
+    "id": "Q24",
+    "split": "held",
+    "group": "carryover",
+    "type": "historical",
+    "question": "How many unused annual leave days rolled forward on May 1, 2025?",
+    "gold": [
+      {
+        "id": "LEV-GL-002@1/L1",
+        "date": "2025-05-01",
+        "fact": "5 days"
+      }
+    ]
+  },
+  {
+    "id": "Q25",
+    "split": "held",
+    "group": "carer",
+    "type": "paraphrase",
+    "question": "How many paid days of caregiver leave do I get?",
+    "gold": [
+      {
+        "id": "LEV-GL-017@1/C1",
+        "date": "2025-12-31",
+        "fact": "3 paid days"
+      }
+    ]
+  },
+  {
+    "id": "Q26",
+    "split": "held",
+    "group": "carer",
+    "type": "paraphrase",
+    "question": "My dependent is ill. How long can I take off?",
+    "gold": [
+      {
+        "id": "LEV-GL-017@1/C1",
+        "date": "2025-12-31",
+        "fact": "3 paid days"
+      }
+    ]
+  },
+  {
+    "id": "Q27",
+    "split": "held",
+    "group": "purchase",
+    "type": "exact",
+    "question": "What is the purchase order threshold in PRC-GL-003?",
+    "gold": [
+      {
+        "id": "PRC-GL-003@1/P1",
+        "date": "2025-12-31",
+        "fact": "USD 500"
+      }
+    ]
+  },
+  {
+    "id": "Q28",
+    "split": "held",
+    "group": "purchase",
+    "type": "exact",
+    "question": "When must a PO be raised?",
+    "gold": [
+      {
+        "id": "PRC-GL-003@1/P1",
+        "date": "2025-12-31",
+        "fact": "USD 500"
+      }
+    ]
+  },
+  {
+    "id": "Q29",
+    "split": "held",
+    "group": "bids",
+    "type": "paraphrase",
+    "question": "How many written quotes for competitive procurement?",
+    "gold": [
+      {
+        "id": "PRC-GL-003@1/P2",
+        "date": "2025-12-31",
+        "fact": "3 written quotes"
+      }
+    ]
+  },
+  {
+    "id": "Q30",
+    "split": "held",
+    "group": "bids",
+    "type": "paraphrase",
+    "question": "Must I solicit multiple bids for a large purchase?",
+    "gold": [
+      {
+        "id": "PRC-GL-003@1/P2",
+        "date": "2025-12-31",
+        "fact": "3 written quotes"
+      }
+    ]
+  },
+  {
+    "id": "Q31",
+    "split": "held",
+    "group": "monitor",
+    "type": "near-match",
+    "question": "What monitor allowance applies to permanent employees?",
+    "gold": [
+      {
+        "id": "REM-GL-011@1/W1",
+        "date": "2025-12-31",
+        "fact": "USD 200"
+      }
+    ]
+  },
+  {
+    "id": "Q32",
+    "split": "held",
+    "group": "monitor",
+    "type": "near-match",
+    "question": "Can a permanent employee expense an external display?",
+    "gold": [
+      {
+        "id": "REM-GL-011@1/W1",
+        "date": "2025-12-31",
+        "fact": "USD 200"
+      }
+    ]
+  },
+  {
+    "id": "Q33",
+    "split": "held",
+    "group": "monitor",
+    "type": "near-match",
+    "question": "Do contractors need approval to borrow an external monitor?",
+    "gold": [
+      {
+        "id": "REM-GL-012@1/W1",
+        "date": "2025-12-31",
+        "fact": "sponsor approval"
+      }
+    ]
+  },
+  {
+    "id": "Q34",
+    "split": "held",
+    "group": "monitor",
+    "type": "near-match",
+    "question": "What is the contractor monitor allowance?",
+    "gold": [
+      {
+        "id": "REM-GL-012@1/W1",
+        "date": "2025-12-31",
+        "fact": "sponsor approval"
+      }
+    ]
+  },
+  {
+    "id": "Q35",
+    "split": "held",
+    "group": "meal",
+    "type": "exact",
+    "question": "UK evening meal cap in EXP-UK-005?",
+    "gold": [
+      {
+        "id": "EXP-UK-005@1/F1",
+        "date": "2025-12-31",
+        "fact": "GBP 28"
+      }
+    ]
+  },
+  {
+    "id": "Q36",
+    "split": "held",
+    "group": "meal",
+    "type": "exact",
+    "question": "How much can I claim for supper in the UK?",
+    "gold": [
+      {
+        "id": "EXP-UK-005@1/F1",
+        "date": "2025-12-31",
+        "fact": "GBP 28"
+      }
+    ]
+  },
+  {
+    "id": "Q37",
+    "split": "held",
+    "group": "connectivity",
+    "type": "paraphrase",
+    "question": "How much is the broadband subsidy?",
+    "gold": [
+      {
+        "id": "REM-GL-020@1/N1",
+        "date": "2025-12-31",
+        "fact": "USD 35"
+      }
+    ]
+  },
+  {
+    "id": "Q38",
+    "split": "held",
+    "group": "connectivity",
+    "type": "paraphrase",
+    "question": "Can permanent staff expense home internet service?",
+    "gold": [
+      {
+        "id": "REM-GL-020@1/N1",
+        "date": "2025-12-31",
+        "fact": "USD 35"
+      }
+    ]
+  },
+  {
+    "id": "Q39",
+    "split": "held",
+    "group": "logs",
+    "type": "exact",
+    "question": "What retention applies to document access logs under SEC-GL-015?",
+    "gold": [
+      {
+        "id": "SEC-GL-015@1/S2",
+        "date": "2025-12-31",
+        "fact": "90 days"
+      }
+    ]
+  },
+  {
+    "id": "Q40",
+    "split": "held",
+    "group": "logs",
+    "type": "exact",
+    "question": "How long do we keep access logs?",
+    "gold": [
+      {
+        "id": "SEC-GL-015@1/S2",
+        "date": "2025-12-31",
+        "fact": "90 days"
+      }
+    ]
+  },
+  {
+    "id": "Q41",
+    "split": "held",
+    "group": "gym",
+    "type": "unanswerable",
+    "question": "Can I claim a gym membership?",
+    "gold": []
+  },
+  {
+    "id": "Q42",
+    "split": "held",
+    "group": "gym",
+    "type": "unanswerable",
+    "question": "Are fitness classes reimbursable?",
+    "gold": []
+  },
+  {
+    "id": "Q43",
+    "split": "held",
+    "group": "parking",
+    "type": "unanswerable",
+    "question": "Can I expense parking at my hotel in India?",
+    "gold": []
+  },
+  {
+    "id": "Q44",
+    "split": "held",
+    "group": "parking",
+    "type": "unanswerable",
+    "question": "Does an Indian hotel booking include valet parking?",
+    "gold": []
+  },
+  {
+    "id": "Q45",
+    "split": "held",
+    "group": "dental",
+    "type": "unanswerable",
+    "question": "Does dental treatment qualify for reimbursement?",
+    "gold": []
+  },
+  {
+    "id": "Q46",
+    "split": "held",
+    "group": "dental",
+    "type": "unanswerable",
+    "question": "Is orthodontic care covered?",
+    "gold": []
+  }
+]

@@ -1,0 +1,6 @@
+-r requirements.txt
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.8.0+cpu
+sentence-transformers==5.1.0
+transformers==4.55.0
+huggingface-hub==0.34.4

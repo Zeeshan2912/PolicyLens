@@ -1,0 +1,152 @@
+[
+  {
+    "policy_id": "TRV-IN-014",
+    "version": 1,
+    "title": "Domestic travel",
+    "region": "India",
+    "employee": "all",
+    "effective_from": "2025-01-01",
+    "effective_to": "2025-07-31",
+    "source": "TRV-IN-014-v1.md"
+  },
+  {
+    "policy_id": "TRV-IN-014",
+    "version": 2,
+    "title": "Domestic travel",
+    "region": "India",
+    "employee": "all",
+    "effective_from": "2025-08-01",
+    "effective_to": null,
+    "source": "TRV-IN-014-v2.pdf"
+  },
+  {
+    "policy_id": "TRV-UK-009",
+    "version": 1,
+    "title": "Domestic travel",
+    "region": "UK",
+    "employee": "all",
+    "effective_from": "2025-01-01",
+    "effective_to": null,
+    "source": "TRV-UK-009-v1.md"
+  },
+  {
+    "policy_id": "EXP-GL-021",
+    "version": 1,
+    "title": "Expense submission",
+    "region": "Global",
+    "employee": "all",
+    "effective_from": "2025-01-01",
+    "effective_to": null,
+    "source": "EXP-GL-021-v1.md"
+  },
+  {
+    "policy_id": "EXP-IN-008",
+    "version": 1,
+    "title": "Mileage reimbursement",
+    "region": "India",
+    "employee": "all",
+    "effective_from": "2025-01-01",
+    "effective_to": null,
+    "source": "EXP-IN-008-v1.md"
+  },
+  {
+    "policy_id": "LEV-GL-002",
+    "version": 1,
+    "title": "Annual leave",
+    "region": "Global",
+    "employee": "all",
+    "effective_from": "2025-01-01",
+    "effective_to": "2025-06-30",
+    "source": "LEV-GL-002-v1.md"
+  },
+  {
+    "policy_id": "LEV-GL-002",
+    "version": 2,
+    "title": "Annual leave",
+    "region": "Global",
+    "employee": "all",
+    "effective_from": "2025-07-01",
+    "effective_to": null,
+    "source": "LEV-GL-002-v2.md"
+  },
+  {
+    "policy_id": "LEV-GL-017",
+    "version": 1,
+    "title": "Caregiver leave",
+    "region": "Global",
+    "employee": "all",
+    "effective_from": "2025-01-01",
+    "effective_to": null,
+    "source": "LEV-GL-017-v1.md"
+  },
+  {
+    "policy_id": "PRC-GL-003",
+    "version": 1,
+    "title": "Purchase authorization",
+    "region": "Global",
+    "employee": "all",
+    "effective_from": "2025-01-01",
+    "effective_to": null,
+    "source": "PRC-GL-003-v1.md"
+  },
+  {
+    "policy_id": "PRC-GL-018",
+    "version": 1,
+    "title": "Vendor onboarding",
+    "region": "Global",
+    "employee": "all",
+    "effective_from": "2025-01-01",
+    "effective_to": null,
+    "source": "PRC-GL-018-v1.md"
+  },
+  {
+    "policy_id": "REM-GL-011",
+    "version": 1,
+    "title": "Remote work equipment",
+    "region": "Global",
+    "employee": "permanent",
+    "effective_from": "2025-01-01",
+    "effective_to": null,
+    "source": "REM-GL-011-v1.md"
+  },
+  {
+    "policy_id": "REM-GL-012",
+    "version": 1,
+    "title": "Contractor equipment",
+    "region": "Global",
+    "employee": "contractor",
+    "effective_from": "2025-01-01",
+    "effective_to": null,
+    "source": "REM-GL-012-v1.md"
+  },
+  {
+    "policy_id": "SEC-GL-015",
+    "version": 1,
+    "title": "Document handling",
+    "region": "Global",
+    "employee": "all",
+    "effective_from": "2025-01-01",
+    "effective_to": null,
+    "source": "SEC-GL-015-v1.md"
+  },
+  {
+    "policy_id": "EXP-UK-005",
+    "version": 1,
+    "title": "Meal reimbursement",
+    "region": "UK",
+    "employee": "all",
+    "effective_from": "2025-01-01",
+    "effective_to": null,
+    "source": "EXP-UK-005-v1.md"
+  },
+  {
+    "policy_id": "REM-GL-020",
+    "version": 1,
+    "title": "Home connectivity",
+    "region": "Global",
+    "employee": "permanent",
+    "effective_from": "2025-01-01",
+    "effective_to": null,
+    "source": "REM-GL-020-v1.md"
+  }
+]
