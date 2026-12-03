@@ -29,7 +29,7 @@ In a second PowerShell in the same folder, run the following. The running API pi
 .\.venv\Scripts\python.exe -m benchmark.run
 ```
 
-[Measured results by mode and split](reports/summary.md) · [Per-query evidence, counters and timings](reports/per-query.json) · [Frozen synthetic labels](benchmark/queries.json)
+[Original four-mode results by split](reports/summary.md) · [Per-query evidence, counters and timings](reports/per-query.json) · [Frozen synthetic labels](benchmark/queries.json)
 
 ### Five-minute demo
 
@@ -37,7 +37,7 @@ In a second PowerShell in the same folder, run the following. The running API pi
 2. **1:00–2:00** Ask “I booked a room for a work trip within India on 15 August 2025. How much per night could I claim?” Expect INR 5,000. Open page 1 of the [revised PDF](demo/TRV-IN-014-v2.pdf) and read H2. Page 2 contains the rail clause.
 3. **2:00–3:00** Ask “How did the India domestic hotel cap change between 15 July and 15 August 2025?” Inspect the two date-labelled citations. Repeat with 2024-12-31 and 2025-08-15. The earlier period has no applicable source and the answer is partial.
 4. **3:00–4:00** Ask “Can I claim a pet-sitting allowance while travelling?” The system reports insufficient evidence. There is no conclusion about whether reimbursement is prohibited.
-5. **4:00–5:00** With models installed, compare BM25 and dense on “On 2025-08-15 what was the Indian lodging limit?” The recorded BM25 run ranked H2 third. Inspect the actual passages in the two columns, then expand the recorded benchmark. Try the caregiver and parking failures below.
+5. **4:00–5:00** With models installed, compare BM25 and dense on “On 2025-08-15 what was the Indian lodging limit?” The recorded BM25 run ranked H2 third. Inspect the actual passages in the two columns, then expand the recorded benchmark. Compare the access-log and parking outcomes below.
 
 ## Architecture
 
@@ -83,7 +83,7 @@ BM25 tokenizes lowercase alphanumeric terms and computes eligible-pool statistic
 
 ### Grounding and local generation
 
-Extractive mode quotes one sufficient source per requested date and normalizes whitespace. The first qualifying top-five hit wins. The gate requires a normalized heading anchor plus a second matching heading/body term, or coverage of the whole nonempty normalized heading. Stop words suppress generic claims vocabulary. A small domain synonym map covers terms such as room/hotel. The development run exposed a missed vendor registration answer, prompting a vendor/supplier alias before held-out evaluation. The gate can reject strong semantic matches and accept an irrelevant question about the same topic.
+Extractive mode quotes the first sufficient top-five clause per requested date. For supported expense phrasings such as “expense X at Y” and “does Y include X?”, the gate isolates the requested item, strips generic cost words, and requires its normalized head word in the clause heading or excerpt. This prevents the location alone from justifying an answer. BM25 then uses the existing heading-overlap rule. Modes with embeddings can also accept the first dense hit in that date's eligible pool when its raw cosine is at least **0.45**. Fusion and cross-encoder scores use different scales; neither is used as a cosine. The gate reuses the vector score computed during retrieval.
 
 On Windows, install Ollama with `winget install --id Ollama.Ollama --exact` and open a new PowerShell in the repository root. If the local service is stopped, run `ollama serve` in another terminal. Pull the model once, then run the live test with output enabled to see each dated answer or abstention and its generation time.
 
@@ -124,24 +124,29 @@ Recall@5 is the mean fraction of required dated clauses found per answerable que
 
 **Decision.** Dense alone was the strongest held-out baseline (Recall@5 and MRR@5 both 1.000). Reranking reached MRR@5 0.975 at a higher CPU cost and yielded the same 14/20 supported answers. Keep BM25 as the zero-download demo and prefer dense for this benchmark once the encoder is available.
 
-**Failure diagnosis.** For Q26, “My dependent is ill. How long can I take off?”, all four methods put the correct caregiver-leave clause first. The heading gate still declined the question. For Q44, the India hotel cap was a real, resolvable citation for a valet-parking question, but its excerpt contained no parking rule. These two errors call for evaluating evidence sufficiency separately from ranking. The held-out results are preserved with both failures.
+### Dense evidence check: development tuning and full rerun
 
-### Dense retrieval with Ollama versus extractive answers
+The original gate accepted hotel clauses for two parking questions and declined supported questions with little heading overlap. These failures were already public. For this revision, tuning used the **20 development queries** and four additional development probes from the same hotel, expense and vendor domains. The frozen 46-query labels, retrieval parameters and generation prompt stayed fixed. Known held-out failures are regression checks; this rerun is not an independent test on unseen traffic.
 
-On 3 December 2026, each of the 46 frozen queries ran once through dense retrieval. Both answer modes received the identical dated top-five result from the same index snapshot. Ollama 0.40.19 used `qwen2.5:0.5b` on CPU, temperature 0, seed 42. The shared evidence gate ran before either answer mode. [Paired answers, source excerpts, model digest, timings and split summaries](reports/dense-generation.json)
+**Calibration.** The first dense hit scored about 0.48 or higher for the answerable development cases and at most 0.31 for the four unanswerable cases. A proof-of-purchase paraphrase scored 0.55 and a first-bill supplier paraphrase scored 0.49. A 0.45 cutoff admitted both. A separate probe about laundry at a hotel scored 0.46 against the hotel cap, demonstrating why cosine alone was insufficient. Both laundry and dry-cleaning probes were declined after checking the expense itself. The original development set retained 16/16 supported answers and 4/4 correct abstentions. The threshold and expense rule were frozen before running held-out evaluation.
 
-- **Answer quality.** Extractive answers contained every required fact with the correct dated citation on **30/36** answerable queries. Ollama did so on **29/36**. Both scored **16/16** on development. On held-out queries the scores were **14/20** extractive and **13/20** Ollama. All four two-date comparisons retained both required facts and citations in each mode.
-- **Citation support.** Both modes cited the exact labelled sections on **30/36** answerable queries. All **36/36** emitted citations in each mode resolved to the ranked source, excerpt, filename and page. The supported-fact score additionally requires the labelled fact string in both the excerpt and the answer line for that date and evidence ID. It checks the labelled facts only.
-- **Abstention.** Both modes declined **8/10** unanswerable queries and **6/36** answerable queries. Ollama made **32** model calls with **zero fallbacks**. Q43 and Q44 both received an India hotel cap in response to a parking question. The hotel clause was genuine but provided no parking rule.
-- **Generation latency.** For the 32 calls, Ollama took **685.4 ms p50** and **1,862.0 ms p95**. Across all 46 requests, including the 14 zero-time abstentions, the figures were **610.8 ms** and **1,639.6 ms**. Extractive generation was **0 ms** for all 46. These are client-side generation and validation times from one sequential pass, including the first call. They exclude retrieval and are not end-to-end request times.
+**Full dense rerun.** Both answer modes used identical top-five evidence for each query. All 46 ranked lists matched the preceding run at commit `79127b2`. Held-out Recall@5 and MRR@5 remained 1.000. [Current dense retrieval report](reports/dense/summary.md) · [Paired answers, citations and timings](reports/dense-generation.json)
+
+- **False answers and false declines.** Both modes declined **10/10** unanswerable queries, up from **8/10**. Q43 (hotel parking) and Q44 (valet parking) both returned insufficient evidence, zero citations and no model call. Incorrect declines fell from **6/36 to 5/36** answerable queries. Q40, “How long do we keep access logs?”, now returns **90 days** from SEC-GL-015 v1, §S2.
+- **Answer quality and support.** The number of answerable queries with all required facts and dated sources rose from **30 to 31/36** extractive and from **29 to 30/36** Ollama. On held-out alone, the counts rose from 14 to **15/20** and from 13 to **14/20**, respectively. Both modes resolved **35/35** emitted citations and retained both facts on all four two-date comparisons.
+- **Generation cost.** Ollama 0.40.19 ran `qwen2.5:0.5b` on CPU. It made **31** calls with zero fallbacks, down from 32 calls. Across those calls, generation and validation took **661.8 ms p50** and **1,946.3 ms p95**. Including the 15 skipped calls gives **585.6 ms** and **1,682.7 ms** across all 46 requests. Extractive generation was 0 ms. These are single-pass observations.
+- **Trade-offs.** An explicit expense check can reject a valid synonym: the source says “monitor” while Q32 asks about an “external display.” Conversely, outside the expense patterns a high cosine can still accept a topically similar passage that omits the requested rule. Q26 (caregiver leave), Q28 (PO), Q30 (bids), Q32 (display) and Q36 (supper) still abstain. The small development set does not establish a generally safe cosine threshold.
 
 **What changed in the answers?** On Q34, the contractor monitor question, Ollama returned “Contractor monitor allowance is unavailable.” The cited clause says that the *cash* allowance is unavailable and that borrowing a monitor requires sponsor approval. Extractive mode retained both details. The frozen label requires “sponsor approval,” so Ollama lost one point despite retrieving and citing the correct clause. Q29 illustrates a limit of that score: Ollama preserved “3 written quotes” and earned credit while omitting the source’s “above USD 5,000” condition.
 
-With the dense index built and the local Ollama model pulled, reproduce the paired run from the repository root:
+With the dense index built and the local Ollama model pulled, reproduce both dense runs from the repository root:
 
 ```powershell
+.\.venv\Scripts\python.exe -m benchmark.run --modes dense --out reports/dense
 .\.venv\Scripts\python.exe -m benchmark.compare_answers
 ```
+
+The gate revision passed 24 fast tests, five real retrieval-model checks and all four live Ollama demo tests.
 
 ### Verification record
 

@@ -19,6 +19,7 @@ class RankedClause(Document):
     date: str
     lex_rank: int | None
     dense_rank: int | None
+    dense_cosine: float | None
     fusion_rank: int | None
     final_rank: int
     score: float

@@ -15,12 +15,12 @@
   "summary": {
     "all": {
       "extractive": {
-        "required_facts": "30/36",
-        "exact_sources": "30/36",
-        "supported_facts": "30/36",
-        "resolved_citations": "36/36",
-        "declined_unanswerable": "8/10",
-        "declined_answerable": "6/36",
+        "required_facts": "31/36",
+        "exact_sources": "31/36",
+        "supported_facts": "31/36",
+        "resolved_citations": "35/35",
+        "declined_unanswerable": "10/10",
+        "declined_answerable": "5/36",
         "calls": 0,
         "genuine": 0,
         "fallbacks": 0,
@@ -31,22 +31,22 @@
         "generation_ms_calls_p50_p95": null
       },
       "ollama": {
-        "required_facts": "29/36",
-        "exact_sources": "30/36",
-        "supported_facts": "29/36",
-        "resolved_citations": "36/36",
-        "declined_unanswerable": "8/10",
-        "declined_answerable": "6/36",
-        "calls": 32,
-        "genuine": 32,
+        "required_facts": "30/36",
+        "exact_sources": "31/36",
+        "supported_facts": "30/36",
+        "resolved_citations": "35/35",
+        "declined_unanswerable": "10/10",
+        "declined_answerable": "5/36",
+        "calls": 31,
+        "genuine": 31,
         "fallbacks": 0,
         "generation_ms_all_p50_p95": [
-          610.8,
-          1639.6
+          585.6,
+          1682.7
         ],
         "generation_ms_calls_p50_p95": [
-          685.4,
-          1862.0
+          661.8,
+          1946.3
         ]
       }
     },
@@ -78,23 +78,23 @@
         "genuine": 16,
         "fallbacks": 0,
         "generation_ms_all_p50_p95": [
-          626.6,
-          2057.8
+          654.2,
+          2134.1
         ],
         "generation_ms_calls_p50_p95": [
-          691.8,
-          2122.4
+          697.3,
+          2244.4
         ]
       }
     },
     "held": {
       "extractive": {
-        "required_facts": "14/20",
-        "exact_sources": "14/20",
-        "supported_facts": "14/20",
-        "resolved_citations": "18/18",
-        "declined_unanswerable": "4/6",
-        "declined_answerable": "6/20",
+        "required_facts": "15/20",
+        "exact_sources": "15/20",
+        "supported_facts": "15/20",
+        "resolved_citations": "17/17",
+        "declined_unanswerable": "6/6",
+        "declined_answerable": "5/20",
         "calls": 0,
         "genuine": 0,
         "fallbacks": 0,
@@ -105,22 +105,22 @@
         "generation_ms_calls_p50_p95": null
       },
       "ollama": {
-        "required_facts": "13/20",
-        "exact_sources": "14/20",
-        "supported_facts": "13/20",
-        "resolved_citations": "18/18",
-        "declined_unanswerable": "4/6",
-        "declined_answerable": "6/20",
-        "calls": 16,
-        "genuine": 16,
+        "required_facts": "14/20",
+        "exact_sources": "15/20",
+        "supported_facts": "14/20",
+        "resolved_citations": "17/17",
+        "declined_unanswerable": "6/6",
+        "declined_answerable": "5/20",
+        "calls": 15,
+        "genuine": 15,
         "fallbacks": 0,
         "generation_ms_all_p50_p95": [
-          594.2,
-          1066.2
+          502.1,
+          1024.6
         ],
         "generation_ms_calls_p50_p95": [
-          661.7,
-          1194.5
+          620.0,
+          1157.8
         ]
       }
     }
@@ -188,7 +188,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 30712.260200001765,
+            "retrieval": 9925.065399962477,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -229,9 +229,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 30712.260200001765,
+            "retrieval": 9925.065399962477,
             "reranking": 0.0,
-            "generation": 2364.6060000173748
+            "generation": 2657.988299964927
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -306,7 +306,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 25.82910005003214,
+            "retrieval": 20.24600002914667,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -347,9 +347,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 25.82910005003214,
+            "retrieval": 20.24600002914667,
             "reranking": 0.0,
-            "generation": 700.762799999211
+            "generation": 719.3606999935582
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -424,7 +424,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.930299990344793,
+            "retrieval": 21.64489997085184,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -465,9 +465,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.930299990344793,
+            "retrieval": 21.64489997085184,
             "reranking": 0.0,
-            "generation": 1029.773100046441
+            "generation": 1037.0520000578836
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -542,7 +542,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.087000019382685,
+            "retrieval": 24.245799984782934,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -583,9 +583,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.087000019382685,
+            "retrieval": 24.245799984782934,
             "reranking": 0.0,
-            "generation": 770.3555999905802
+            "generation": 744.6314999833703
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -677,7 +677,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.772499974351376,
+            "retrieval": 28.489199990872294,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -731,9 +731,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.772499974351376,
+            "retrieval": 28.489199990872294,
             "reranking": 0.0,
-            "generation": 2041.6657999739982
+            "generation": 2106.5548000042327
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -826,7 +826,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.76800002437085,
+            "retrieval": 32.227299991063774,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -880,9 +880,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.76800002437085,
+            "retrieval": 32.227299991063774,
             "reranking": 0.0,
-            "generation": 1715.012900007423
+            "generation": 1786.0023000393994
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -940,7 +940,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 23.07429997017607,
+            "retrieval": 22.64650003053248,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -967,7 +967,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 23.07429997017607,
+            "retrieval": 22.64650003053248,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1024,7 +1024,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 20.661899994593114,
+            "retrieval": 20.7689999951981,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1051,7 +1051,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 20.661899994593114,
+            "retrieval": 20.7689999951981,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1126,7 +1126,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.07139999093488,
+            "retrieval": 22.315000009257346,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1167,9 +1167,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.07139999093488,
+            "retrieval": 22.315000009257346,
             "reranking": 0.0,
-            "generation": 699.4465999887325
+            "generation": 702.2982000489719
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -1244,7 +1244,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 18.187000008765608,
+            "retrieval": 19.656799966469407,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1285,9 +1285,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 18.187000008765608,
+            "retrieval": 19.656799966469407,
             "reranking": 0.0,
-            "generation": 551.4764999970794
+            "generation": 570.2698000241071
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -1362,7 +1362,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 16.871199943125248,
+            "retrieval": 23.968399967998266,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1403,9 +1403,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 16.871199943125248,
+            "retrieval": 23.968399967998266,
             "reranking": 0.0,
-            "generation": 564.0617999597453
+            "generation": 646.543400012888
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -1480,7 +1480,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.605500020086765,
+            "retrieval": 24.030799977481365,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1521,9 +1521,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.605500020086765,
+            "retrieval": 24.030799977481365,
             "reranking": 0.0,
-            "generation": 586.3317999755964
+            "generation": 568.8231000094675
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -1598,7 +1598,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.83569998992607,
+            "retrieval": 21.491699968464673,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1639,9 +1639,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.83569998992607,
+            "retrieval": 21.491699968464673,
             "reranking": 0.0,
-            "generation": 684.1616000165232
+            "generation": 661.7890999768861
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -1716,7 +1716,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 18.20600003702566,
+            "retrieval": 21.297500003129244,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1757,9 +1757,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 18.20600003702566,
+            "retrieval": 21.297500003129244,
             "reranking": 0.0,
-            "generation": 503.78069997532293
+            "generation": 511.7834999691695
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -1834,7 +1834,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.38099999865517,
+            "retrieval": 19.555000006221235,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1875,9 +1875,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.38099999865517,
+            "retrieval": 19.555000006221235,
             "reranking": 0.0,
-            "generation": 624.2399000329897
+            "generation": 692.3012000042945
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -1952,7 +1952,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 25.83619998767972,
+            "retrieval": 23.78709998447448,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -1993,9 +1993,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 25.83619998767972,
+            "retrieval": 23.78709998447448,
             "reranking": 0.0,
-            "generation": 619.5974000147544
+            "generation": 612.2193000046536
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -2070,7 +2070,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.678299992345273,
+            "retrieval": 19.093899987637997,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2111,9 +2111,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.678299992345273,
+            "retrieval": 19.093899987637997,
             "reranking": 0.0,
-            "generation": 770.2449000207707
+            "generation": 710.2000000304542
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -2188,7 +2188,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 18.295399961061776,
+            "retrieval": 19.94239998748526,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2229,9 +2229,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 18.295399961061776,
+            "retrieval": 19.94239998748526,
             "reranking": 0.0,
-            "generation": 629.0522000053898
+            "generation": 606.7406000220217
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -2288,7 +2288,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 16.5182999917306,
+            "retrieval": 19.12020001327619,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2315,7 +2315,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 16.5182999917306,
+            "retrieval": 19.12020001327619,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2372,7 +2372,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 17.347200016956776,
+            "retrieval": 19.53469996806234,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2399,7 +2399,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 17.347200016956776,
+            "retrieval": 19.53469996806234,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2491,7 +2491,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.27600000333041,
+            "retrieval": 21.16469998145476,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2545,9 +2545,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.27600000333041,
+            "retrieval": 21.16469998145476,
             "reranking": 0.0,
-            "generation": 1413.1688000052236
+            "generation": 1372.9270999901928
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -2640,7 +2640,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 27.432399976532906,
+            "retrieval": 21.590499964077026,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2694,9 +2694,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 27.432399976532906,
+            "retrieval": 21.590499964077026,
             "reranking": 0.0,
-            "generation": 1121.6387000167742
+            "generation": 1065.5497999978252
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -2772,7 +2772,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 23.787799989804626,
+            "retrieval": 24.112800019793212,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2813,9 +2813,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 23.787799989804626,
+            "retrieval": 24.112800019793212,
             "reranking": 0.0,
-            "generation": 769.2790000000969
+            "generation": 763.4119999711402
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -2890,7 +2890,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 24.284300045110285,
+            "retrieval": 22.245100000873208,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -2931,9 +2931,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 24.284300045110285,
+            "retrieval": 22.245100000873208,
             "reranking": 0.0,
-            "generation": 595.571200014092
+            "generation": 581.8433000240475
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -3008,7 +3008,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.488200000021607,
+            "retrieval": 19.429399981163442,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3049,9 +3049,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 21.488200000021607,
+            "retrieval": 19.429399981163442,
             "reranking": 0.0,
-            "generation": 636.8635999970138
+            "generation": 619.9698999989778
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -3114,7 +3114,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 20.765800029039383,
+            "retrieval": 18.279300013091415,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3141,7 +3141,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 20.765800029039383,
+            "retrieval": 18.279300013091415,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3216,7 +3216,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.790700022596866,
+            "retrieval": 19.980499986559153,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3257,9 +3257,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.790700022596866,
+            "retrieval": 19.980499986559153,
             "reranking": 0.0,
-            "generation": 850.5845000036061
+            "generation": 901.7282999702729
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -3322,7 +3322,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 21.310899988748133,
+            "retrieval": 53.51699999300763,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3349,7 +3349,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 21.310899988748133,
+            "retrieval": 53.51699999300763,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3424,7 +3424,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.059999988414347,
+            "retrieval": 37.94639999978244,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3465,9 +3465,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.059999988414347,
+            "retrieval": 37.94639999978244,
             "reranking": 0.0,
-            "generation": 541.6928000049666
+            "generation": 589.2973999725655
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -3530,7 +3530,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 21.485600038431585,
+            "retrieval": 19.912399991881102,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3557,7 +3557,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 21.485600038431585,
+            "retrieval": 19.912399991881102,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3632,7 +3632,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 18.752000003587455,
+            "retrieval": 20.30839998042211,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3673,9 +3673,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 18.752000003587455,
+            "retrieval": 20.30839998042211,
             "reranking": 0.0,
-            "generation": 732.2633999865502
+            "generation": 718.4288999997079
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -3738,7 +3738,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 26.877199998125434,
+            "retrieval": 21.015400008764118,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3765,7 +3765,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 26.877199998125434,
+            "retrieval": 21.015400008764118,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3840,7 +3840,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 20.375899970531464,
+            "retrieval": 20.396400010213256,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3881,9 +3881,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 20.375899970531464,
+            "retrieval": 20.396400010213256,
             "reranking": 0.0,
-            "generation": 686.6086000227369
+            "generation": 739.3440999439918
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -3958,7 +3958,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.582899985834956,
+            "retrieval": 25.140999990981072,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -3999,9 +3999,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 19.582899985834956,
+            "retrieval": 25.140999990981072,
             "reranking": 0.0,
-            "generation": 483.0035999766551
+            "generation": 449.3843999807723
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -4076,7 +4076,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.820100013632327,
+            "retrieval": 22.401499969419092,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4117,9 +4117,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 22.820100013632327,
+            "retrieval": 22.401499969419092,
             "reranking": 0.0,
-            "generation": 624.0318000200205
+            "generation": 610.3342000278644
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -4182,7 +4182,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.35280003817752,
+            "retrieval": 18.352099985349923,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4209,7 +4209,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.35280003817752,
+            "retrieval": 18.352099985349923,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4284,7 +4284,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 20.838500000536442,
+            "retrieval": 17.620099999476224,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4325,9 +4325,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 20.838500000536442,
+            "retrieval": 17.620099999476224,
             "reranking": 0.0,
-            "generation": 609.7027999931015
+            "generation": 562.9970000009052
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -4402,7 +4402,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 23.255000007338822,
+            "retrieval": 18.289699975866824,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4443,9 +4443,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 23.255000007338822,
+            "retrieval": 18.289699975866824,
             "reranking": 0.0,
-            "generation": 592.8916000411846
+            "generation": 536.3441000226885
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -4520,7 +4520,7 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 20.420299959369004,
+            "retrieval": 24.8581999912858,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4561,9 +4561,9 @@
             }
           ],
           "timings_ms": {
-            "retrieval": 20.420299959369004,
+            "retrieval": 24.8581999912858,
             "reranking": 0.0,
-            "generation": 611.934500047937
+            "generation": 661.8221999960952
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
@@ -4613,8 +4613,8 @@
       ],
       "extractive": {
         "answer": {
-          "text": "2025-12-31: insufficient supporting evidence in the selected scope.",
-          "status": "insufficient evidence",
+          "text": "2025-12-31 [E1] Retain document access logs for 90 days.",
+          "status": "answered",
           "retrieval_mode": "dense",
           "answer_mode": "extractive",
           "dates": [
@@ -4624,26 +4624,40 @@
             "region": null,
             "employee": null
           },
-          "citations": [],
+          "citations": [
+            {
+              "evidence_id": "E1",
+              "date": "2025-12-31",
+              "policy_id": "SEC-GL-015",
+              "version": 1,
+              "section": "S2",
+              "heading": "Retention",
+              "page": null,
+              "excerpt": "Retain document access logs for 90 days.",
+              "source": "SEC-GL-015-v1.md"
+            }
+          ],
           "timings_ms": {
-            "retrieval": 18.916499975603074,
+            "retrieval": 24.152499972842634,
             "reranking": 0.0,
             "generation": 0.0
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
         },
-        "resolved": [],
-        "exact_sources": false,
-        "required_facts": false,
-        "supported_facts": false
+        "resolved": [
+          true
+        ],
+        "exact_sources": true,
+        "required_facts": true,
+        "supported_facts": true
       },
       "ollama": {
         "answer": {
-          "text": "2025-12-31: insufficient supporting evidence in the selected scope.",
-          "status": "insufficient evidence",
+          "text": "2025-12-31 [E1] Retain document access logs for 90 days.",
+          "status": "answered",
           "retrieval_mode": "dense",
-          "answer_mode": "extractive",
+          "answer_mode": "ollama",
           "dates": [
             "2025-12-31"
           ],
@@ -4651,19 +4665,33 @@
             "region": null,
             "employee": null
           },
-          "citations": [],
+          "citations": [
+            {
+              "evidence_id": "E1",
+              "date": "2025-12-31",
+              "policy_id": "SEC-GL-015",
+              "version": 1,
+              "section": "S2",
+              "heading": "Retention",
+              "page": null,
+              "excerpt": "Retain document access logs for 90 days.",
+              "source": "SEC-GL-015-v1.md"
+            }
+          ],
           "timings_ms": {
-            "retrieval": 18.916499975603074,
+            "retrieval": 24.152499972842634,
             "reranking": 0.0,
-            "generation": 0.0
+            "generation": 467.9009999963455
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
         },
-        "resolved": [],
-        "exact_sources": false,
-        "required_facts": false,
-        "supported_facts": false
+        "resolved": [
+          true
+        ],
+        "exact_sources": true,
+        "required_facts": true,
+        "supported_facts": true
       }
     },
     {
@@ -4710,7 +4738,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.028000009711832,
+            "retrieval": 18.781699996907264,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4737,7 +4765,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 19.028000009711832,
+            "retrieval": 18.781699996907264,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4794,7 +4822,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 20.82109998445958,
+            "retrieval": 17.86830002674833,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4821,7 +4849,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 20.82109998445958,
+            "retrieval": 17.86830002674833,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -4865,8 +4893,8 @@
       ],
       "extractive": {
         "answer": {
-          "text": "2025-12-31 [E1] For domestic bookings within India, the nightly hotel reimbursement cap is INR 5,000 per night. The booking date determines the cap, regardless of the stay date.",
-          "status": "answered",
+          "text": "2025-12-31: insufficient supporting evidence in the selected scope.",
+          "status": "insufficient evidence",
           "retrieval_mode": "dense",
           "answer_mode": "extractive",
           "dates": [
@@ -4876,40 +4904,26 @@
             "region": "India",
             "employee": null
           },
-          "citations": [
-            {
-              "evidence_id": "E1",
-              "date": "2025-12-31",
-              "policy_id": "TRV-IN-014",
-              "version": 2,
-              "section": "H2",
-              "heading": "Hotel accommodation",
-              "page": 1,
-              "excerpt": "For domestic bookings within India, the nightly hotel reimbursement cap is INR 5,000 per night. The booking date determines the cap, regardless of the stay date.",
-              "source": "TRV-IN-014-v2.pdf"
-            }
-          ],
+          "citations": [],
           "timings_ms": {
-            "retrieval": 20.64020000398159,
+            "retrieval": 19.59729997906834,
             "reranking": 0.0,
             "generation": 0.0
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
         },
-        "resolved": [
-          true
-        ],
+        "resolved": [],
         "exact_sources": null,
         "required_facts": null,
         "supported_facts": null
       },
       "ollama": {
         "answer": {
-          "text": "2025-12-31 [E1] For domestic bookings within India, the nightly hotel reimbursement cap is INR 5,000 per night.",
-          "status": "answered",
+          "text": "2025-12-31: insufficient supporting evidence in the selected scope.",
+          "status": "insufficient evidence",
           "retrieval_mode": "dense",
-          "answer_mode": "ollama",
+          "answer_mode": "extractive",
           "dates": [
             "2025-12-31"
           ],
@@ -4917,30 +4931,16 @@
             "region": "India",
             "employee": null
           },
-          "citations": [
-            {
-              "evidence_id": "E1",
-              "date": "2025-12-31",
-              "policy_id": "TRV-IN-014",
-              "version": 2,
-              "section": "H2",
-              "heading": "Hotel accommodation",
-              "page": 1,
-              "excerpt": "For domestic bookings within India, the nightly hotel reimbursement cap is INR 5,000 per night. The booking date determines the cap, regardless of the stay date.",
-              "source": "TRV-IN-014-v2.pdf"
-            }
-          ],
+          "citations": [],
           "timings_ms": {
-            "retrieval": 20.64020000398159,
+            "retrieval": 19.59729997906834,
             "reranking": 0.0,
-            "generation": 899.9822000041604
+            "generation": 0.0
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
         },
-        "resolved": [
-          true
-        ],
+        "resolved": [],
         "exact_sources": null,
         "required_facts": null,
         "supported_facts": null
@@ -4977,8 +4977,8 @@
       ],
       "extractive": {
         "answer": {
-          "text": "2025-12-31 [E1] For domestic bookings within India, the nightly hotel reimbursement cap is INR 5,000 per night. The booking date determines the cap, regardless of the stay date.",
-          "status": "answered",
+          "text": "2025-12-31: insufficient supporting evidence in the selected scope.",
+          "status": "insufficient evidence",
           "retrieval_mode": "dense",
           "answer_mode": "extractive",
           "dates": [
@@ -4988,40 +4988,26 @@
             "region": "India",
             "employee": null
           },
-          "citations": [
-            {
-              "evidence_id": "E1",
-              "date": "2025-12-31",
-              "policy_id": "TRV-IN-014",
-              "version": 2,
-              "section": "H2",
-              "heading": "Hotel accommodation",
-              "page": 1,
-              "excerpt": "For domestic bookings within India, the nightly hotel reimbursement cap is INR 5,000 per night. The booking date determines the cap, regardless of the stay date.",
-              "source": "TRV-IN-014-v2.pdf"
-            }
-          ],
+          "citations": [],
           "timings_ms": {
-            "retrieval": 18.782800005283207,
+            "retrieval": 19.587400020100176,
             "reranking": 0.0,
             "generation": 0.0
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
         },
-        "resolved": [
-          true
-        ],
+        "resolved": [],
         "exact_sources": null,
         "required_facts": null,
         "supported_facts": null
       },
       "ollama": {
         "answer": {
-          "text": "2025-12-31 [E1] For domestic bookings within India, the nightly hotel reimbursement cap is INR 5,000 per night.",
-          "status": "answered",
+          "text": "2025-12-31: insufficient supporting evidence in the selected scope.",
+          "status": "insufficient evidence",
           "retrieval_mode": "dense",
-          "answer_mode": "ollama",
+          "answer_mode": "extractive",
           "dates": [
             "2025-12-31"
           ],
@@ -5029,30 +5015,16 @@
             "region": "India",
             "employee": null
           },
-          "citations": [
-            {
-              "evidence_id": "E1",
-              "date": "2025-12-31",
-              "policy_id": "TRV-IN-014",
-              "version": 2,
-              "section": "H2",
-              "heading": "Hotel accommodation",
-              "page": 1,
-              "excerpt": "For domestic bookings within India, the nightly hotel reimbursement cap is INR 5,000 per night. The booking date determines the cap, regardless of the stay date.",
-              "source": "TRV-IN-014-v2.pdf"
-            }
-          ],
+          "citations": [],
           "timings_ms": {
-            "retrieval": 18.782800005283207,
+            "retrieval": 19.587400020100176,
             "reranking": 0.0,
-            "generation": 701.2558999704197
+            "generation": 0.0
           },
           "snapshot": "a4e269562fbd2774eea31970625c78089d30eee81bf3cb3fb86a1aa548a202d0",
           "warning": null
         },
-        "resolved": [
-          true
-        ],
+        "resolved": [],
         "exact_sources": null,
         "required_facts": null,
         "supported_facts": null
@@ -5102,7 +5074,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 24.997000000439584,
+            "retrieval": 16.643299954012036,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -5129,7 +5101,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 24.997000000439584,
+            "retrieval": 16.643299954012036,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -5186,7 +5158,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 25.007500022184104,
+            "retrieval": 18.505499989259988,
             "reranking": 0.0,
             "generation": 0.0
           },
@@ -5213,7 +5185,7 @@
           },
           "citations": [],
           "timings_ms": {
-            "retrieval": 25.007500022184104,
+            "retrieval": 18.505499989259988,
             "reranking": 0.0,
             "generation": 0.0
           },

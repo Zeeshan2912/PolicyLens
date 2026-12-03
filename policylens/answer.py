@@ -38,11 +38,52 @@ def terms(text):
     return {ALIASES.get(t, t) for t in tokens(text)} - STOP
 
 
+# Isolate an explicitly requested expense from its location or travel context.
+EXPENSE_OBJECT = re.compile(
+    r"\b(?:expense|claim|pay for|include[sd]?|reimburse[sd]?|how much for)\s+(?:for\s+)?"
+    r"(?P<item>[^?.,;]+)",
+    re.I,
+)
+PASSIVE_EXPENSE = re.compile(
+    r"^\s*(?:is|are)\s+(?P<item>[^?.,;]+?)\s+(?:covered|reimbursable|included)\b",
+    re.I,
+)
+GENERIC_COST = set(
+    "the an a my our for cost costs fee fees charge charges cash service allowance reimbursement reimbursed".split()
+)
+
+
+def expense_topic(question):
+    for pattern in (PASSIVE_EXPENSE, EXPENSE_OBJECT):
+        match = pattern.search(question)
+        if not match:
+            continue
+        item = re.split(
+            r"\s+(?:at|during|while|when|on|within|in|for)\b",
+            match["item"],
+            maxsplit=1,
+            flags=re.I,
+        )[0]
+        words = [
+            ALIASES.get(word, word)
+            for word in tokens(item)
+            if word not in GENERIC_COST and word not in STOP
+        ]
+        if words:
+            return words[-1]
+    return None
+
+
 def sufficient(question, c):
     q = terms(question)
     heading = terms(c["heading"])
     body = terms(c["excerpt"])
-    # Require a topic anchor and a second matching term, or the whole heading.
+    topic = expense_topic(question)
+    if topic and topic not in heading | body:
+        return False
+    # Cosine is independent of BM25, fusion and cross-encoder score scales.
+    if c.get("dense_rank") == 1 and c.get("dense_cosine", 0) >= 0.45:
+        return True
     anchor = heading & q
     return bool(anchor and (len(q & (heading | body)) >= 2 or heading <= q))
 

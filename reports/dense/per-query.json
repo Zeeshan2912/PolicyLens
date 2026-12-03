@@ -1,0 +1,3193 @@
+[
+  {
+    "id": "Q01",
+    "split": "dev",
+    "group": "india-hotel-july",
+    "type": "historical",
+    "question": "What was the nightly hotel cap for an India domestic booking on 15 July 2025?",
+    "gold": [
+      {
+        "id": "TRV-IN-014@1/H2",
+        "date": "2025-07-15",
+        "fact": "INR 4,000"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-07-15",
+        "TRV-IN-014@1/H2"
+      ],
+      [
+        "2025-07-15",
+        "TRV-IN-014@1/R1"
+      ],
+      [
+        "2025-07-15",
+        "REM-GL-020@1/N1"
+      ],
+      [
+        "2025-07-15",
+        "LEV-GL-002@2/L1"
+      ],
+      [
+        "2025-07-15",
+        "EXP-IN-008@1/M1"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-07-15",
+        "TRV-IN-014@1/H2"
+      ]
+    ],
+    "answer": "2025-07-15 [E1] For domestic bookings within India, the nightly hotel reimbursement cap is INR 4,000 per night. The booking date determines the cap, regardless of the stay date.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      17.82239996828139,
+      16.24710002215579,
+      16.280799987725914
+    ],
+    "stages_ms": {
+      "retrieval": 16.085500014014542,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-07-15": {
+        "eligible": 22,
+        "lexical": 0,
+        "dense": 22,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q02",
+    "split": "dev",
+    "group": "india-hotel-july",
+    "type": "historical",
+    "question": "How much could I spend on a room in India on July 15, 2025?",
+    "gold": [
+      {
+        "id": "TRV-IN-014@1/H2",
+        "date": "2025-07-15",
+        "fact": "INR 4,000"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-07-15",
+        "TRV-IN-014@1/H2"
+      ],
+      [
+        "2025-07-15",
+        "REM-GL-020@1/N1"
+      ],
+      [
+        "2025-07-15",
+        "EXP-IN-008@1/M1"
+      ],
+      [
+        "2025-07-15",
+        "REM-GL-011@1/W1"
+      ],
+      [
+        "2025-07-15",
+        "PRC-GL-003@1/P2"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-07-15",
+        "TRV-IN-014@1/H2"
+      ]
+    ],
+    "answer": "2025-07-15 [E1] For domestic bookings within India, the nightly hotel reimbursement cap is INR 4,000 per night. The booking date determines the cap, regardless of the stay date.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      17.787099990528077,
+      17.18079997226596,
+      16.492600028868765
+    ],
+    "stages_ms": {
+      "retrieval": 16.288099985104054,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-07-15": {
+        "eligible": 22,
+        "lexical": 0,
+        "dense": 22,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q03",
+    "split": "dev",
+    "group": "india-hotel-aug",
+    "type": "paraphrase",
+    "question": "I booked a room for a work trip within India on 15 August 2025. How much per night could I claim?",
+    "gold": [
+      {
+        "id": "TRV-IN-014@2/H2",
+        "date": "2025-08-15",
+        "fact": "INR 5,000"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-08-15",
+        "TRV-IN-014@2/H2"
+      ],
+      [
+        "2025-08-15",
+        "REM-GL-011@1/W1"
+      ],
+      [
+        "2025-08-15",
+        "EXP-IN-008@1/M1"
+      ],
+      [
+        "2025-08-15",
+        "REM-GL-020@1/N1"
+      ],
+      [
+        "2025-08-15",
+        "EXP-IN-008@1/M2"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-08-15",
+        "TRV-IN-014@2/H2"
+      ]
+    ],
+    "answer": "2025-08-15 [E1] For domestic bookings within India, the nightly hotel reimbursement cap is INR 5,000 per night. The booking date determines the cap, regardless of the stay date.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      18.62950000213459,
+      17.766900011338294,
+      17.245099996216595
+    ],
+    "stages_ms": {
+      "retrieval": 17.03380001708865,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-08-15": {
+        "eligible": 22,
+        "lexical": 0,
+        "dense": 22,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q04",
+    "split": "dev",
+    "group": "india-hotel-aug",
+    "type": "paraphrase",
+    "question": "On 2025-08-15 what was the Indian lodging limit?",
+    "gold": [
+      {
+        "id": "TRV-IN-014@2/H2",
+        "date": "2025-08-15",
+        "fact": "INR 5,000"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-08-15",
+        "TRV-IN-014@2/H2"
+      ],
+      [
+        "2025-08-15",
+        "LEV-GL-002@2/L1"
+      ],
+      [
+        "2025-08-15",
+        "EXP-IN-008@1/M2"
+      ],
+      [
+        "2025-08-15",
+        "EXP-IN-008@1/M1"
+      ],
+      [
+        "2025-08-15",
+        "REM-GL-020@1/N1"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-08-15",
+        "TRV-IN-014@2/H2"
+      ]
+    ],
+    "answer": "2025-08-15 [E1] For domestic bookings within India, the nightly hotel reimbursement cap is INR 5,000 per night. The booking date determines the cap, regardless of the stay date.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      16.733600001316518,
+      18.8149000168778,
+      19.00719996774569
+    ],
+    "stages_ms": {
+      "retrieval": 18.87400000123307,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-08-15": {
+        "eligible": 22,
+        "lexical": 0,
+        "dense": 22,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q05",
+    "split": "dev",
+    "group": "india-hotel-comparison",
+    "type": "comparison",
+    "question": "How did the India domestic hotel cap change between 15 July and 15 August 2025?",
+    "gold": [
+      {
+        "id": "TRV-IN-014@1/H2",
+        "date": "2025-07-15",
+        "fact": "INR 4,000"
+      },
+      {
+        "id": "TRV-IN-014@2/H2",
+        "date": "2025-08-15",
+        "fact": "INR 5,000"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-07-15",
+        "TRV-IN-014@1/H2"
+      ],
+      [
+        "2025-08-15",
+        "TRV-IN-014@2/H2"
+      ],
+      [
+        "2025-07-15",
+        "TRV-IN-014@1/R1"
+      ],
+      [
+        "2025-08-15",
+        "TRV-IN-014@2/R1"
+      ],
+      [
+        "2025-07-15",
+        "EXP-IN-008@1/M1"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-07-15",
+        "TRV-IN-014@1/H2"
+      ],
+      [
+        "2025-08-15",
+        "TRV-IN-014@2/H2"
+      ]
+    ],
+    "answer": "2025-07-15 [E1] For domestic bookings within India, the nightly hotel reimbursement cap is INR 4,000 per night. The booking date determines the cap, regardless of the stay date.\n\n2025-08-15 [E2] For domestic bookings within India, the nightly hotel reimbursement cap is INR 5,000 per night. The booking date determines the cap, regardless of the stay date.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      16.67250000173226,
+      17.366599990054965,
+      17.78950000880286
+    ],
+    "stages_ms": {
+      "retrieval": 17.555099970195442,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-07-15": {
+        "eligible": 22,
+        "lexical": 0,
+        "dense": 22,
+        "reranked": 0
+      },
+      "2025-08-15": {
+        "eligible": 22,
+        "lexical": 0,
+        "dense": 22,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q06",
+    "split": "dev",
+    "group": "india-hotel-comparison",
+    "type": "comparison",
+    "question": "Compare Indian hotel reimbursement on 2025-07-15 and 2025-08-15.",
+    "gold": [
+      {
+        "id": "TRV-IN-014@1/H2",
+        "date": "2025-07-15",
+        "fact": "INR 4,000"
+      },
+      {
+        "id": "TRV-IN-014@2/H2",
+        "date": "2025-08-15",
+        "fact": "INR 5,000"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-07-15",
+        "TRV-IN-014@1/H2"
+      ],
+      [
+        "2025-08-15",
+        "TRV-IN-014@2/H2"
+      ],
+      [
+        "2025-07-15",
+        "EXP-IN-008@1/M1"
+      ],
+      [
+        "2025-08-15",
+        "EXP-IN-008@1/M1"
+      ],
+      [
+        "2025-07-15",
+        "EXP-IN-008@1/M2"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-07-15",
+        "TRV-IN-014@1/H2"
+      ],
+      [
+        "2025-08-15",
+        "TRV-IN-014@2/H2"
+      ]
+    ],
+    "answer": "2025-07-15 [E1] For domestic bookings within India, the nightly hotel reimbursement cap is INR 4,000 per night. The booking date determines the cap, regardless of the stay date.\n\n2025-08-15 [E2] For domestic bookings within India, the nightly hotel reimbursement cap is INR 5,000 per night. The booking date determines the cap, regardless of the stay date.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      16.974299971479923,
+      18.072000006213784,
+      18.770099966786802
+    ],
+    "stages_ms": {
+      "retrieval": 18.660500005353242,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-07-15": {
+        "eligible": 22,
+        "lexical": 0,
+        "dense": 22,
+        "reranked": 0
+      },
+      "2025-08-15": {
+        "eligible": 22,
+        "lexical": 0,
+        "dense": 22,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q07",
+    "split": "dev",
+    "group": "pet-care",
+    "type": "unanswerable",
+    "question": "Can I claim a pet-sitting allowance while travelling?",
+    "gold": [],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "EXP-UK-005@1/F2"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-011@1/W1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-IN-008@1/M2"
+      ],
+      [
+        "2025-12-31",
+        "EXP-UK-005@1/F1"
+      ],
+      [
+        "2025-12-31",
+        "TRV-UK-009@1/H2"
+      ]
+    ],
+    "citations": [],
+    "answer": "2025-12-31: insufficient supporting evidence in the selected scope.",
+    "status": "insufficient evidence",
+    "recall": null,
+    "mrr": null,
+    "all_found": null,
+    "facts": null,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      16.57909998903051,
+      15.695500012952834,
+      16.14199997857213
+    ],
+    "stages_ms": {
+      "retrieval": 16.05030003702268,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q08",
+    "split": "dev",
+    "group": "pet-care",
+    "type": "unanswerable",
+    "question": "Will the company pay for a kennel while I am away?",
+    "gold": [],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "LEV-GL-017@1/C1"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-011@1/W2"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-011@1/W1"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-020@1/N1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-UK-005@1/F2"
+      ]
+    ],
+    "citations": [],
+    "answer": "2025-12-31: insufficient supporting evidence in the selected scope.",
+    "status": "insufficient evidence",
+    "recall": null,
+    "mrr": null,
+    "all_found": null,
+    "facts": null,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      15.51840000320226,
+      16.434199991635978,
+      17.196400032844394
+    ],
+    "stages_ms": {
+      "retrieval": 17.086899955756962,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q09",
+    "split": "dev",
+    "group": "filing",
+    "type": "exact",
+    "question": "EXP-GL-021 expense filing deadline?",
+    "gold": [
+      {
+        "id": "EXP-GL-021@1/E1",
+        "date": "2025-12-31",
+        "fact": "30 calendar days"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "EXP-GL-021@1/E1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-GL-021@1/E2"
+      ],
+      [
+        "2025-12-31",
+        "LEV-GL-002@2/L2"
+      ],
+      [
+        "2025-12-31",
+        "LEV-GL-002@2/L1"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-011@1/W2"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-12-31",
+        "EXP-GL-021@1/E1"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] Submit the expense report within 30 calendar days of the purchase.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      15.139599971007556,
+      16.117600025609136,
+      15.997400041669607
+    ],
+    "stages_ms": {
+      "retrieval": 15.905400039628148,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q10",
+    "split": "dev",
+    "group": "filing",
+    "type": "exact",
+    "question": "When must I submit an expense report?",
+    "gold": [
+      {
+        "id": "EXP-GL-021@1/E1",
+        "date": "2025-12-31",
+        "fact": "30 calendar days"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "EXP-GL-021@1/E1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-GL-021@1/E2"
+      ],
+      [
+        "2025-12-31",
+        "LEV-GL-002@2/L2"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-012@1/W1"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-018@1/V1"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-12-31",
+        "EXP-GL-021@1/E1"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] Submit the expense report within 30 calendar days of the purchase.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      15.32869995571673,
+      17.695999995339662,
+      16.88890001969412
+    ],
+    "stages_ms": {
+      "retrieval": 16.77159999962896,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q11",
+    "split": "dev",
+    "group": "lost",
+    "type": "paraphrase",
+    "question": "What paperwork replaces lost receipts?",
+    "gold": [
+      {
+        "id": "EXP-GL-021@1/E2",
+        "date": "2025-12-31",
+        "fact": "signed missing-receipt declaration"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "EXP-GL-021@1/E2"
+      ],
+      [
+        "2025-12-31",
+        "SEC-GL-015@1/S2"
+      ],
+      [
+        "2025-12-31",
+        "SEC-GL-015@1/S1"
+      ],
+      [
+        "2025-12-31",
+        "TRV-IN-014@2/R1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-GL-021@1/E1"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-12-31",
+        "EXP-GL-021@1/E2"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] Attach a signed missing-receipt declaration when the original receipt is lost.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      14.87069996073842,
+      16.37339999433607,
+      13.94040003651753
+    ],
+    "stages_ms": {
+      "retrieval": 13.858199992682785,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q12",
+    "split": "dev",
+    "group": "lost",
+    "type": "paraphrase",
+    "question": "I lost the original receipt. What must I attach?",
+    "gold": [
+      {
+        "id": "EXP-GL-021@1/E2",
+        "date": "2025-12-31",
+        "fact": "signed missing-receipt declaration"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "EXP-GL-021@1/E2"
+      ],
+      [
+        "2025-12-31",
+        "TRV-IN-014@2/R1"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-018@1/V2"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P1"
+      ],
+      [
+        "2025-12-31",
+        "SEC-GL-015@1/S1"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-12-31",
+        "EXP-GL-021@1/E2"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] Attach a signed missing-receipt declaration when the original receipt is lost.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      15.459399961400777,
+      16.1661000456661,
+      14.887900033500046
+    ],
+    "stages_ms": {
+      "retrieval": 14.791499997954816,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q13",
+    "split": "dev",
+    "group": "vendor",
+    "type": "exact",
+    "question": "Which supplier registration form does PRC-GL-018 require?",
+    "gold": [
+      {
+        "id": "PRC-GL-018@1/V1",
+        "date": "2025-12-31",
+        "fact": "VND-7"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "PRC-GL-018@1/V1"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P1"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-018@1/V2"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P2"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-012@1/W1"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-12-31",
+        "PRC-GL-018@1/V1"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] New vendors must submit form VND-7 before their first invoice.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      16.698299965355545,
+      15.675100032240152,
+      15.901799954008311
+    ],
+    "stages_ms": {
+      "retrieval": 15.803900023456663,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q14",
+    "split": "dev",
+    "group": "vendor",
+    "type": "exact",
+    "question": "What do new vendors submit before their first invoice?",
+    "gold": [
+      {
+        "id": "PRC-GL-018@1/V1",
+        "date": "2025-12-31",
+        "fact": "VND-7"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "PRC-GL-018@1/V1"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P2"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-GL-021@1/E1"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-018@1/V2"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-12-31",
+        "PRC-GL-018@1/V1"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] New vendors must submit form VND-7 before their first invoice.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      16.083900001831353,
+      16.98519999627024,
+      16.20740001089871
+    ],
+    "stages_ms": {
+      "retrieval": 16.091099998448044,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q15",
+    "split": "dev",
+    "group": "mileage",
+    "type": "near-match",
+    "question": "India personal vehicle mileage rate?",
+    "gold": [
+      {
+        "id": "EXP-IN-008@1/M1",
+        "date": "2025-12-31",
+        "fact": "INR 12"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "EXP-IN-008@1/M1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-IN-008@1/M2"
+      ],
+      [
+        "2025-12-31",
+        "TRV-IN-014@2/H2"
+      ],
+      [
+        "2025-12-31",
+        "TRV-IN-014@2/R1"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-020@1/N1"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-12-31",
+        "EXP-IN-008@1/M1"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] Business mileage in a private car is reimbursed at INR 12 per kilometre.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      15.632700000423938,
+      14.631500001996756,
+      16.26210001995787
+    ],
+    "stages_ms": {
+      "retrieval": 16.16890000877902,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 22,
+        "lexical": 0,
+        "dense": 22,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q16",
+    "split": "dev",
+    "group": "mileage",
+    "type": "near-match",
+    "question": "How much is business mileage in a private car?",
+    "gold": [
+      {
+        "id": "EXP-IN-008@1/M1",
+        "date": "2025-12-31",
+        "fact": "INR 12"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "EXP-IN-008@1/M1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-IN-008@1/M2"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-020@1/N1"
+      ],
+      [
+        "2025-12-31",
+        "TRV-UK-009@1/H2"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-011@1/W1"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-12-31",
+        "EXP-IN-008@1/M1"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] Business mileage in a private car is reimbursed at INR 12 per kilometre.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      16.482100007124245,
+      17.246500006876886,
+      16.19259995641187
+    ],
+    "stages_ms": {
+      "retrieval": 16.07570005580783,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q17",
+    "split": "dev",
+    "group": "uk-hotel",
+    "type": "near-match",
+    "question": "What is the UK hotel accommodation cap?",
+    "gold": [
+      {
+        "id": "TRV-UK-009@1/H2",
+        "date": "2025-12-31",
+        "fact": "GBP 145"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "TRV-UK-009@1/H2"
+      ],
+      [
+        "2025-12-31",
+        "EXP-UK-005@1/F1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-UK-005@1/F2"
+      ],
+      [
+        "2025-12-31",
+        "TRV-UK-009@1/R1"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-020@1/N1"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-12-31",
+        "TRV-UK-009@1/H2"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] For domestic bookings within the UK, the nightly hotel reimbursement cap is GBP 145 per night.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      16.004899982362986,
+      14.742700033821166,
+      23.106200038455427
+    ],
+    "stages_ms": {
+      "retrieval": 23.020300024654716,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 22,
+        "lexical": 0,
+        "dense": 22,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q18",
+    "split": "dev",
+    "group": "uk-hotel",
+    "type": "near-match",
+    "question": "How much for a hotel room in the United Kingdom?",
+    "gold": [
+      {
+        "id": "TRV-UK-009@1/H2",
+        "date": "2025-12-31",
+        "fact": "GBP 145"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "TRV-UK-009@1/H2"
+      ],
+      [
+        "2025-12-31",
+        "EXP-UK-005@1/F1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-UK-005@1/F2"
+      ],
+      [
+        "2025-12-31",
+        "TRV-UK-009@1/R1"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-020@1/N1"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-12-31",
+        "TRV-UK-009@1/H2"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] For domestic bookings within the UK, the nightly hotel reimbursement cap is GBP 145 per night.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      17.455099965445697,
+      15.095099981408566,
+      16.343299997970462
+    ],
+    "stages_ms": {
+      "retrieval": 16.246900020632893,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 22,
+        "lexical": 0,
+        "dense": 22,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q19",
+    "split": "dev",
+    "group": "bonus",
+    "type": "unanswerable",
+    "question": "How much is the joining bonus?",
+    "gold": [],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "REM-GL-020@1/N1"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P2"
+      ],
+      [
+        "2025-12-31",
+        "LEV-GL-017@1/C1"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-011@1/W1"
+      ],
+      [
+        "2025-12-31",
+        "TRV-UK-009@1/H2"
+      ]
+    ],
+    "citations": [],
+    "answer": "2025-12-31: insufficient supporting evidence in the selected scope.",
+    "status": "insufficient evidence",
+    "recall": null,
+    "mrr": null,
+    "all_found": null,
+    "facts": null,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      17.468500009272248,
+      16.19110000319779,
+      14.962200017180294
+    ],
+    "stages_ms": {
+      "retrieval": 14.877500012516975,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q20",
+    "split": "dev",
+    "group": "bonus",
+    "type": "unanswerable",
+    "question": "Is a signing incentive provided?",
+    "gold": [],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P2"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P1"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-012@1/W1"
+      ],
+      [
+        "2025-12-31",
+        "TRV-IN-014@2/H2"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-018@1/V2"
+      ]
+    ],
+    "citations": [],
+    "answer": "2025-12-31: insufficient supporting evidence in the selected scope.",
+    "status": "insufficient evidence",
+    "recall": null,
+    "mrr": null,
+    "all_found": null,
+    "facts": null,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      17.024500004481524,
+      15.204600000288337,
+      20.559800032060593
+    ],
+    "stages_ms": {
+      "retrieval": 20.454599987715483,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q21",
+    "split": "held",
+    "group": "carryover",
+    "type": "comparison",
+    "question": "Compare annual leave carryover on 30 June and 1 July 2025.",
+    "gold": [
+      {
+        "id": "LEV-GL-002@1/L1",
+        "date": "2025-06-30",
+        "fact": "5 days"
+      },
+      {
+        "id": "LEV-GL-002@2/L1",
+        "date": "2025-07-01",
+        "fact": "8 days"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-06-30",
+        "LEV-GL-002@1/L1"
+      ],
+      [
+        "2025-07-01",
+        "LEV-GL-002@2/L1"
+      ],
+      [
+        "2025-06-30",
+        "LEV-GL-002@1/L2"
+      ],
+      [
+        "2025-07-01",
+        "LEV-GL-002@2/L2"
+      ],
+      [
+        "2025-06-30",
+        "LEV-GL-017@1/C1"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-06-30",
+        "LEV-GL-002@1/L1"
+      ],
+      [
+        "2025-07-01",
+        "LEV-GL-002@2/L1"
+      ]
+    ],
+    "answer": "2025-06-30 [E1] Employees may carry over 5 days of unused annual leave into the next year.\n\n2025-07-01 [E2] Employees may carry over 8 days of unused annual leave into the next year.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      24.546100001316518,
+      22.925800003577024,
+      33.247900020796806
+    ],
+    "stages_ms": {
+      "retrieval": 32.88770001381636,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-06-30": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      },
+      "2025-07-01": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q22",
+    "split": "held",
+    "group": "carryover",
+    "type": "comparison",
+    "question": "How did unused annual leave change between 2025-06-30 and 2025-07-01?",
+    "gold": [
+      {
+        "id": "LEV-GL-002@1/L1",
+        "date": "2025-06-30",
+        "fact": "5 days"
+      },
+      {
+        "id": "LEV-GL-002@2/L1",
+        "date": "2025-07-01",
+        "fact": "8 days"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-06-30",
+        "LEV-GL-002@1/L1"
+      ],
+      [
+        "2025-07-01",
+        "LEV-GL-002@2/L1"
+      ],
+      [
+        "2025-06-30",
+        "LEV-GL-002@1/L2"
+      ],
+      [
+        "2025-07-01",
+        "LEV-GL-002@2/L2"
+      ],
+      [
+        "2025-06-30",
+        "LEV-GL-017@1/C1"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-06-30",
+        "LEV-GL-002@1/L1"
+      ],
+      [
+        "2025-07-01",
+        "LEV-GL-002@2/L1"
+      ]
+    ],
+    "answer": "2025-06-30 [E1] Employees may carry over 5 days of unused annual leave into the next year.\n\n2025-07-01 [E2] Employees may carry over 8 days of unused annual leave into the next year.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      27.370400028303266,
+      35.3076999890618,
+      28.624099970329553
+    ],
+    "stages_ms": {
+      "retrieval": 28.334899980109185,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-06-30": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      },
+      "2025-07-01": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q23",
+    "split": "held",
+    "group": "carryover",
+    "type": "historical",
+    "question": "What was the carryover limit on 1 May 2025?",
+    "gold": [
+      {
+        "id": "LEV-GL-002@1/L1",
+        "date": "2025-05-01",
+        "fact": "5 days"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-05-01",
+        "LEV-GL-002@1/L1"
+      ],
+      [
+        "2025-05-01",
+        "TRV-IN-014@1/H2"
+      ],
+      [
+        "2025-05-01",
+        "TRV-UK-009@1/R1"
+      ],
+      [
+        "2025-05-01",
+        "TRV-UK-009@1/H2"
+      ],
+      [
+        "2025-05-01",
+        "EXP-IN-008@1/M2"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-05-01",
+        "LEV-GL-002@1/L1"
+      ]
+    ],
+    "answer": "2025-05-01 [E1] Employees may carry over 5 days of unused annual leave into the next year.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      21.980100020300597,
+      20.188000053167343,
+      20.29930002754554
+    ],
+    "stages_ms": {
+      "retrieval": 20.10249998420477,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-05-01": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q24",
+    "split": "held",
+    "group": "carryover",
+    "type": "historical",
+    "question": "How many unused annual leave days rolled forward on May 1, 2025?",
+    "gold": [
+      {
+        "id": "LEV-GL-002@1/L1",
+        "date": "2025-05-01",
+        "fact": "5 days"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-05-01",
+        "LEV-GL-002@1/L1"
+      ],
+      [
+        "2025-05-01",
+        "LEV-GL-002@1/L2"
+      ],
+      [
+        "2025-05-01",
+        "LEV-GL-017@1/C1"
+      ],
+      [
+        "2025-05-01",
+        "SEC-GL-015@1/S2"
+      ],
+      [
+        "2025-05-01",
+        "TRV-IN-014@1/H2"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-05-01",
+        "LEV-GL-002@1/L1"
+      ]
+    ],
+    "answer": "2025-05-01 [E1] Employees may carry over 5 days of unused annual leave into the next year.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      18.585700017865747,
+      19.859699998050928,
+      19.569599942769855
+    ],
+    "stages_ms": {
+      "retrieval": 19.381899968720973,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-05-01": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q25",
+    "split": "held",
+    "group": "carer",
+    "type": "paraphrase",
+    "question": "How many paid days of caregiver leave do I get?",
+    "gold": [
+      {
+        "id": "LEV-GL-017@1/C1",
+        "date": "2025-12-31",
+        "fact": "3 paid days"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "LEV-GL-017@1/C1"
+      ],
+      [
+        "2025-12-31",
+        "LEV-GL-017@1/C2"
+      ],
+      [
+        "2025-12-31",
+        "LEV-GL-002@2/L2"
+      ],
+      [
+        "2025-12-31",
+        "LEV-GL-002@2/L1"
+      ],
+      [
+        "2025-12-31",
+        "TRV-IN-014@2/H2"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-12-31",
+        "LEV-GL-017@1/C1"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] Employees receive 3 paid days per year to care for a sick dependent.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      18.560900003649294,
+      20.137299958150834,
+      20.750500028952956
+    ],
+    "stages_ms": {
+      "retrieval": 20.618500013370067,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q26",
+    "split": "held",
+    "group": "carer",
+    "type": "paraphrase",
+    "question": "My dependent is ill. How long can I take off?",
+    "gold": [
+      {
+        "id": "LEV-GL-017@1/C1",
+        "date": "2025-12-31",
+        "fact": "3 paid days"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "LEV-GL-017@1/C1"
+      ],
+      [
+        "2025-12-31",
+        "LEV-GL-002@2/L2"
+      ],
+      [
+        "2025-12-31",
+        "LEV-GL-002@2/L1"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-011@1/W2"
+      ],
+      [
+        "2025-12-31",
+        "LEV-GL-017@1/C2"
+      ]
+    ],
+    "citations": [],
+    "answer": "2025-12-31: insufficient supporting evidence in the selected scope.",
+    "status": "insufficient evidence",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": false,
+    "support": false,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": false,
+    "timings_ms": [
+      18.21609999751672,
+      16.713500022888184,
+      18.35989998653531
+    ],
+    "stages_ms": {
+      "retrieval": 18.242600024677813,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q27",
+    "split": "held",
+    "group": "purchase",
+    "type": "exact",
+    "question": "What is the purchase order threshold in PRC-GL-003?",
+    "gold": [
+      {
+        "id": "PRC-GL-003@1/P1",
+        "date": "2025-12-31",
+        "fact": "USD 500"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P1"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P2"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-018@1/V1"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-018@1/V2"
+      ],
+      [
+        "2025-12-31",
+        "EXP-GL-021@1/E1"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P1"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] A purchase order (PO) is required before committing more than USD 500 to a supplier.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      21.407300024293363,
+      17.29190000332892,
+      18.566399987321347
+    ],
+    "stages_ms": {
+      "retrieval": 18.433500023093075,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q28",
+    "split": "held",
+    "group": "purchase",
+    "type": "exact",
+    "question": "When must a PO be raised?",
+    "gold": [
+      {
+        "id": "PRC-GL-003@1/P1",
+        "date": "2025-12-31",
+        "fact": "USD 500"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P1"
+      ],
+      [
+        "2025-12-31",
+        "TRV-UK-009@1/R1"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-018@1/V1"
+      ],
+      [
+        "2025-12-31",
+        "LEV-GL-017@1/C1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-UK-005@1/F2"
+      ]
+    ],
+    "citations": [],
+    "answer": "2025-12-31: insufficient supporting evidence in the selected scope.",
+    "status": "insufficient evidence",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": false,
+    "support": false,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": false,
+    "timings_ms": [
+      19.624500011559576,
+      16.00989996222779,
+      17.002400010824203
+    ],
+    "stages_ms": {
+      "retrieval": 16.91840001149103,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q29",
+    "split": "held",
+    "group": "bids",
+    "type": "paraphrase",
+    "question": "How many written quotes for competitive procurement?",
+    "gold": [
+      {
+        "id": "PRC-GL-003@1/P2",
+        "date": "2025-12-31",
+        "fact": "3 written quotes"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P2"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-018@1/V1"
+      ],
+      [
+        "2025-12-31",
+        "SEC-GL-015@1/S1"
+      ],
+      [
+        "2025-12-31",
+        "TRV-UK-009@1/R1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-IN-008@1/M1"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P2"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] Obtain 3 written quotes for procurement above USD 5,000.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      16.739699989557266,
+      16.35390002047643,
+      19.476599991321564
+    ],
+    "stages_ms": {
+      "retrieval": 19.384599989280105,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q30",
+    "split": "held",
+    "group": "bids",
+    "type": "paraphrase",
+    "question": "Must I solicit multiple bids for a large purchase?",
+    "gold": [
+      {
+        "id": "PRC-GL-003@1/P2",
+        "date": "2025-12-31",
+        "fact": "3 written quotes"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P2"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P1"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-018@1/V1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-GL-021@1/E1"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-020@1/N1"
+      ]
+    ],
+    "citations": [],
+    "answer": "2025-12-31: insufficient supporting evidence in the selected scope.",
+    "status": "insufficient evidence",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": false,
+    "support": false,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": false,
+    "timings_ms": [
+      19.709300016984344,
+      19.488399964757264,
+      20.978600019589067
+    ],
+    "stages_ms": {
+      "retrieval": 20.85660002194345,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q31",
+    "split": "held",
+    "group": "monitor",
+    "type": "near-match",
+    "question": "What monitor allowance applies to permanent employees?",
+    "gold": [
+      {
+        "id": "REM-GL-011@1/W1",
+        "date": "2025-12-31",
+        "fact": "USD 200"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "REM-GL-011@1/W1"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-020@1/N1"
+      ],
+      [
+        "2025-12-31",
+        "LEV-GL-017@1/C1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-UK-005@1/F1"
+      ],
+      [
+        "2025-12-31",
+        "LEV-GL-002@2/L1"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-12-31",
+        "REM-GL-011@1/W1"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] Permanent employees can claim USD 200 toward an external monitor once every 3 years.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      18.18379998439923,
+      18.0755999754183,
+      19.344599975738674
+    ],
+    "stages_ms": {
+      "retrieval": 19.237799977418035,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 24,
+        "lexical": 0,
+        "dense": 24,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q32",
+    "split": "held",
+    "group": "monitor",
+    "type": "near-match",
+    "question": "Can a permanent employee expense an external display?",
+    "gold": [
+      {
+        "id": "REM-GL-011@1/W1",
+        "date": "2025-12-31",
+        "fact": "USD 200"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "REM-GL-011@1/W1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-UK-005@1/F2"
+      ],
+      [
+        "2025-12-31",
+        "EXP-GL-021@1/E2"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-020@1/N1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-IN-008@1/M2"
+      ]
+    ],
+    "citations": [],
+    "answer": "2025-12-31: insufficient supporting evidence in the selected scope.",
+    "status": "insufficient evidence",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": false,
+    "support": false,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": false,
+    "timings_ms": [
+      16.036599990911782,
+      16.670299984980375,
+      20.19860001746565
+    ],
+    "stages_ms": {
+      "retrieval": 20.105900010094047,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 24,
+        "lexical": 0,
+        "dense": 24,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q33",
+    "split": "held",
+    "group": "monitor",
+    "type": "near-match",
+    "question": "Do contractors need approval to borrow an external monitor?",
+    "gold": [
+      {
+        "id": "REM-GL-012@1/W1",
+        "date": "2025-12-31",
+        "fact": "sponsor approval"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "REM-GL-012@1/W1"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-012@1/W2"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P1"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-018@1/V1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-GL-021@1/E2"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-12-31",
+        "REM-GL-012@1/W1"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] Contractors must obtain sponsor approval before borrowing an external monitor. A cash monitor allowance is unavailable to contractors.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      17.6725999917835,
+      16.505900013726205,
+      19.73790000192821
+    ],
+    "stages_ms": {
+      "retrieval": 19.624800013843924,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 22,
+        "lexical": 0,
+        "dense": 22,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q34",
+    "split": "held",
+    "group": "monitor",
+    "type": "near-match",
+    "question": "What is the contractor monitor allowance?",
+    "gold": [
+      {
+        "id": "REM-GL-012@1/W1",
+        "date": "2025-12-31",
+        "fact": "sponsor approval"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "REM-GL-012@1/W1"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-012@1/W2"
+      ],
+      [
+        "2025-12-31",
+        "LEV-GL-017@1/C1"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P2"
+      ],
+      [
+        "2025-12-31",
+        "TRV-UK-009@1/H2"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-12-31",
+        "REM-GL-012@1/W1"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] Contractors must obtain sponsor approval before borrowing an external monitor. A cash monitor allowance is unavailable to contractors.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      18.624900025315583,
+      16.164899978321046,
+      16.464599990285933
+    ],
+    "stages_ms": {
+      "retrieval": 16.375000006519258,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 22,
+        "lexical": 0,
+        "dense": 22,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q35",
+    "split": "held",
+    "group": "meal",
+    "type": "exact",
+    "question": "UK evening meal cap in EXP-UK-005?",
+    "gold": [
+      {
+        "id": "EXP-UK-005@1/F1",
+        "date": "2025-12-31",
+        "fact": "GBP 28"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "EXP-UK-005@1/F1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-UK-005@1/F2"
+      ],
+      [
+        "2025-12-31",
+        "TRV-UK-009@1/H2"
+      ],
+      [
+        "2025-12-31",
+        "TRV-UK-009@1/R1"
+      ],
+      [
+        "2025-12-31",
+        "LEV-GL-002@2/L1"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-12-31",
+        "EXP-UK-005@1/F1"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] The evening meal allowance is GBP 28 per traveller. Alcohol is excluded.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      19.366799970157444,
+      18.323500000406057,
+      17.677599971648306
+    ],
+    "stages_ms": {
+      "retrieval": 17.576800019014627,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 22,
+        "lexical": 0,
+        "dense": 22,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q36",
+    "split": "held",
+    "group": "meal",
+    "type": "exact",
+    "question": "How much can I claim for supper in the UK?",
+    "gold": [
+      {
+        "id": "EXP-UK-005@1/F1",
+        "date": "2025-12-31",
+        "fact": "GBP 28"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "EXP-UK-005@1/F1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-UK-005@1/F2"
+      ],
+      [
+        "2025-12-31",
+        "TRV-UK-009@1/H2"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-011@1/W1"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-020@1/N1"
+      ]
+    ],
+    "citations": [],
+    "answer": "2025-12-31: insufficient supporting evidence in the selected scope.",
+    "status": "insufficient evidence",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": false,
+    "support": false,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": false,
+    "timings_ms": [
+      17.947399988770485,
+      17.56429998204112,
+      15.14660002430901
+    ],
+    "stages_ms": {
+      "retrieval": 15.051399997901171,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 22,
+        "lexical": 0,
+        "dense": 22,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q37",
+    "split": "held",
+    "group": "connectivity",
+    "type": "paraphrase",
+    "question": "How much is the broadband subsidy?",
+    "gold": [
+      {
+        "id": "REM-GL-020@1/N1",
+        "date": "2025-12-31",
+        "fact": "USD 35"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "REM-GL-020@1/N1"
+      ],
+      [
+        "2025-12-31",
+        "TRV-UK-009@1/H2"
+      ],
+      [
+        "2025-12-31",
+        "EXP-IN-008@1/M1"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P2"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-011@1/W1"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-12-31",
+        "REM-GL-020@1/N1"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] Permanent employees may claim USD 35 per month for home broadband.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      15.3330999892205,
+      15.485400042962283,
+      14.694299956317991
+    ],
+    "stages_ms": {
+      "retrieval": 14.609000005293638,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q38",
+    "split": "held",
+    "group": "connectivity",
+    "type": "paraphrase",
+    "question": "Can permanent staff expense home internet service?",
+    "gold": [
+      {
+        "id": "REM-GL-020@1/N1",
+        "date": "2025-12-31",
+        "fact": "USD 35"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "REM-GL-020@1/N1"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-011@1/W1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-IN-008@1/M2"
+      ],
+      [
+        "2025-12-31",
+        "LEV-GL-017@1/C1"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-020@1/N2"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-12-31",
+        "REM-GL-020@1/N1"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] Permanent employees may claim USD 35 per month for home broadband.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      16.344200004823506,
+      15.405200014356524,
+      14.963699970394373
+    ],
+    "stages_ms": {
+      "retrieval": 14.855500019621104,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 24,
+        "lexical": 0,
+        "dense": 24,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q39",
+    "split": "held",
+    "group": "logs",
+    "type": "exact",
+    "question": "What retention applies to document access logs under SEC-GL-015?",
+    "gold": [
+      {
+        "id": "SEC-GL-015@1/S2",
+        "date": "2025-12-31",
+        "fact": "90 days"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "SEC-GL-015@1/S2"
+      ],
+      [
+        "2025-12-31",
+        "SEC-GL-015@1/S1"
+      ],
+      [
+        "2025-12-31",
+        "LEV-GL-002@2/L1"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-011@1/W2"
+      ],
+      [
+        "2025-12-31",
+        "LEV-GL-002@2/L2"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-12-31",
+        "SEC-GL-015@1/S2"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] Retain document access logs for 90 days.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      16.945899988058954,
+      16.352000006008893,
+      16.415200021583587
+    ],
+    "stages_ms": {
+      "retrieval": 16.30959997419268,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q40",
+    "split": "held",
+    "group": "logs",
+    "type": "exact",
+    "question": "How long do we keep access logs?",
+    "gold": [
+      {
+        "id": "SEC-GL-015@1/S2",
+        "date": "2025-12-31",
+        "fact": "90 days"
+      }
+    ],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "SEC-GL-015@1/S2"
+      ],
+      [
+        "2025-12-31",
+        "LEV-GL-002@2/L1"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-020@1/N2"
+      ],
+      [
+        "2025-12-31",
+        "LEV-GL-002@2/L2"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-011@1/W2"
+      ]
+    ],
+    "citations": [
+      [
+        "2025-12-31",
+        "SEC-GL-015@1/S2"
+      ]
+    ],
+    "answer": "2025-12-31 [E1] Retain document access logs for 90 days.",
+    "status": "answered",
+    "recall": 1.0,
+    "mrr": 1.0,
+    "all_found": 1,
+    "facts": true,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      15.21310000680387,
+      15.583999978844076,
+      15.956700022798032
+    ],
+    "stages_ms": {
+      "retrieval": 15.872599964495748,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q41",
+    "split": "held",
+    "group": "gym",
+    "type": "unanswerable",
+    "question": "Can I claim a gym membership?",
+    "gold": [],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "EXP-UK-005@1/F2"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-020@1/N1"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-011@1/W1"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P1"
+      ],
+      [
+        "2025-12-31",
+        "TRV-UK-009@1/R1"
+      ]
+    ],
+    "citations": [],
+    "answer": "2025-12-31: insufficient supporting evidence in the selected scope.",
+    "status": "insufficient evidence",
+    "recall": null,
+    "mrr": null,
+    "all_found": null,
+    "facts": null,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      14.950099983252585,
+      14.846700010821223,
+      15.592699986882508
+    ],
+    "stages_ms": {
+      "retrieval": 15.506800031289458,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q42",
+    "split": "held",
+    "group": "gym",
+    "type": "unanswerable",
+    "question": "Are fitness classes reimbursable?",
+    "gold": [],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "EXP-UK-005@1/F2"
+      ],
+      [
+        "2025-12-31",
+        "EXP-IN-008@1/M2"
+      ],
+      [
+        "2025-12-31",
+        "TRV-UK-009@1/R1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-IN-008@1/M1"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-011@1/W2"
+      ]
+    ],
+    "citations": [],
+    "answer": "2025-12-31: insufficient supporting evidence in the selected scope.",
+    "status": "insufficient evidence",
+    "recall": null,
+    "mrr": null,
+    "all_found": null,
+    "facts": null,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      14.712799980770797,
+      15.63669997267425,
+      15.419800009112805
+    ],
+    "stages_ms": {
+      "retrieval": 15.334800002165139,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q43",
+    "split": "held",
+    "group": "parking",
+    "type": "unanswerable",
+    "question": "Can I expense parking at my hotel in India?",
+    "gold": [],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "TRV-IN-014@2/H2"
+      ],
+      [
+        "2025-12-31",
+        "EXP-IN-008@1/M1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-IN-008@1/M2"
+      ],
+      [
+        "2025-12-31",
+        "TRV-IN-014@2/R1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-GL-021@1/E2"
+      ]
+    ],
+    "citations": [],
+    "answer": "2025-12-31: insufficient supporting evidence in the selected scope.",
+    "status": "insufficient evidence",
+    "recall": null,
+    "mrr": null,
+    "all_found": null,
+    "facts": null,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      15.199299959931523,
+      16.011400031857193,
+      15.325399988796562
+    ],
+    "stages_ms": {
+      "retrieval": 15.215000021271408,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 22,
+        "lexical": 0,
+        "dense": 22,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q44",
+    "split": "held",
+    "group": "parking",
+    "type": "unanswerable",
+    "question": "Does an Indian hotel booking include valet parking?",
+    "gold": [],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "TRV-IN-014@2/H2"
+      ],
+      [
+        "2025-12-31",
+        "EXP-IN-008@1/M1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-IN-008@1/M2"
+      ],
+      [
+        "2025-12-31",
+        "TRV-IN-014@2/R1"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P1"
+      ]
+    ],
+    "citations": [],
+    "answer": "2025-12-31: insufficient supporting evidence in the selected scope.",
+    "status": "insufficient evidence",
+    "recall": null,
+    "mrr": null,
+    "all_found": null,
+    "facts": null,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      14.969799958635122,
+      18.688400043174624,
+      16.393000027164817
+    ],
+    "stages_ms": {
+      "retrieval": 16.27369999187067,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 22,
+        "lexical": 0,
+        "dense": 22,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q45",
+    "split": "held",
+    "group": "dental",
+    "type": "unanswerable",
+    "question": "Does dental treatment qualify for reimbursement?",
+    "gold": [],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "REM-GL-020@1/N1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-UK-005@1/F2"
+      ],
+      [
+        "2025-12-31",
+        "LEV-GL-017@1/C1"
+      ],
+      [
+        "2025-12-31",
+        "EXP-IN-008@1/M2"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-012@1/W1"
+      ]
+    ],
+    "citations": [],
+    "answer": "2025-12-31: insufficient supporting evidence in the selected scope.",
+    "status": "insufficient evidence",
+    "recall": null,
+    "mrr": null,
+    "all_found": null,
+    "facts": null,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      14.648900018073618,
+      15.73919999646023,
+      15.514599974267185
+    ],
+    "stages_ms": {
+      "retrieval": 15.429100021719933,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  },
+  {
+    "id": "Q46",
+    "split": "held",
+    "group": "dental",
+    "type": "unanswerable",
+    "question": "Is orthodontic care covered?",
+    "gold": [],
+    "mode": "dense",
+    "ranked": [
+      [
+        "2025-12-31",
+        "LEV-GL-017@1/C1"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-012@1/W1"
+      ],
+      [
+        "2025-12-31",
+        "LEV-GL-017@1/C2"
+      ],
+      [
+        "2025-12-31",
+        "PRC-GL-003@1/P1"
+      ],
+      [
+        "2025-12-31",
+        "REM-GL-020@1/N1"
+      ]
+    ],
+    "citations": [],
+    "answer": "2025-12-31: insufficient supporting evidence in the selected scope.",
+    "status": "insufficient evidence",
+    "recall": null,
+    "mrr": null,
+    "all_found": null,
+    "facts": null,
+    "support": true,
+    "ids_resolve": true,
+    "eligible": true,
+    "correct_periods": true,
+    "timings_ms": [
+      18.6905000009574,
+      18.244100036099553,
+      15.625300002284348
+    ],
+    "stages_ms": {
+      "retrieval": 15.521500026807189,
+      "reranking": 0.0,
+      "generation": 0.0
+    },
+    "candidates": {
+      "2025-12-31": {
+        "eligible": 26,
+        "lexical": 0,
+        "dense": 26,
+        "reranked": 0
+      }
+    }
+  }
+]

@@ -200,6 +200,7 @@ def search(q, db=DB):
                 date=d,
                 lex_rank=rank(i, a),
                 dense_rank=rank(i, b),
+                dense_cosine=float(sem[i]) if i in sem else None,
                 fusion_rank=rank(i, fused) if q.mode in ("hybrid", "rerank") else None,
                 final_rank=j,
                 score=float(cross.get(i, scores[i])),

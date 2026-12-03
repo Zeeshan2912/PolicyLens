@@ -256,3 +256,37 @@ def test_real_generation(repo, monkeypatch, case):
         assert "H2 Hotel accommodation" in text
         assert gold["fact"] in citation["excerpt"]
         assert citation["excerpt"] in " ".join(text.split())
+
+
+@pytest.mark.parametrize(
+    ("question", "clause_id"),
+    [
+        ("Can I expense laundry at my hotel in India?", None),
+        ("Does the hotel booking include dry cleaning?", None),
+        ("What do I file if I misplaced my proof of purchase?", "EXP-GL-021@1/E2"),
+        (
+            "Which paperwork lets a new supplier send their first bill?",
+            "PRC-GL-018@1/V1",
+        ),
+    ],
+)
+@pytest.mark.models
+def test_development_evidence_probes(repo, question, clause_id):
+    ingest(*repo, dense=True)
+    a = ask(repo[1], question, mode="dense")
+    ids = [f"{c.policy_id}@{c.version}/{c.section}" for c in a.citations]
+    assert ids == ([clause_id] if clause_id else [])
+
+
+def test_explicit_expense_requires_its_own_evidence():
+    question = "Does the hotel booking include dry cleaning?"
+    clause = dict(
+        heading="Hotel accommodation",
+        excerpt="A hotel room costs INR 5,000 per night.",
+        dense_rank=1,
+        dense_cosine=0.90,
+    )
+    assert not answer_module.sufficient(question, clause)
+    assert answer_module.sufficient(
+        question, dict(clause, excerpt="Hotel bookings include dry cleaning.")
+    )
