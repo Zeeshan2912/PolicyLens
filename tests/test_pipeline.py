@@ -347,3 +347,19 @@ def test_dense_known_paraphrases_and_parking(repo):
             (c.date, f"{c.policy_id}@{c.version}/{c.section}") for c in a.citations
         ] == [(g["date"], g["id"]) for g in case["gold"]], case_id
         assert all(g["fact"] in a.text for g in case["gold"]), case_id
+
+
+def test_generated_conditions_stay_with_their_evidence(repo):
+    citations = ask(repo[1], CASES[0]["question"]).citations
+    c = citations[0]
+    required = answer_module.condition_sentences(c.excerpt)
+    assert len(required) == 2
+    claim = Claim(evidence_id=c.evidence_id, text=required[0])
+    (line,), quotes = validate_claims([claim], citations)
+    assert all(line.count(s) == 1 for s in required)
+    assert quotes == {c.evidence_id: [required[1]]}
+    assert f"Source wording: {required[1]}" in line
+    (_,), quotes = validate_claims(
+        [claim.model_copy(update={"text": c.excerpt})], citations
+    )
+    assert not quotes

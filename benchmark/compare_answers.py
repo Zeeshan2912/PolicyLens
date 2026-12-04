@@ -1,5 +1,6 @@
 """Run both answer modes on each frozen dense top five. Requires local Ollama."""
 
+import argparse
 import hashlib
 import json
 import platform
@@ -21,7 +22,50 @@ def server_info(endpoint):
         return json.load(r)
 
 
-def measure(q, evidence, gold, sources):
+def condition_checks(answer, gold, rubric):
+    checks = []
+    for date, clause in gold:
+        if clause not in rubric:
+            continue
+        citation = next(
+            (
+                c
+                for c in answer.citations
+                if c.date == date and f"{c.policy_id}@{c.version}/{c.section}" == clause
+            ),
+            None,
+        )
+        prefix = f"{date} [{citation.evidence_id}] " if citation else None
+        line = next(
+            (
+                s[len(prefix) :]
+                for s in answer.text.splitlines()
+                if prefix and s.startswith(prefix)
+            ),
+            "",
+        )
+        missing = [p for p in rubric[clause] if p.casefold() not in line.casefold()]
+        direct = line
+        if citation and citation.evidence_id in answer.quoted_conditions:
+            direct = line.removesuffix(
+                "  Source wording: "
+                + " ".join(answer.quoted_conditions[citation.evidence_id])
+            )
+        missing_direct = [
+            p for p in rubric[clause] if p.casefold() not in direct.casefold()
+        ]
+        checks.append(
+            dict(
+                date=date,
+                clause=clause,
+                missing=missing,
+                missing_before_quotes=missing_direct,
+            )
+        )
+    return checks
+
+
+def measure(q, evidence, gold, sources, rubric):
     a = answer(q, evidence)
     facts = {}
     resolved = []
@@ -57,6 +101,7 @@ def measure(q, evidence, gold, sources):
         exact_sources=exact_source if gold else None,
         required_facts=matches if gold else None,
         supported_facts=supported if gold else None,
+        conditions=condition_checks(a, gold, rubric),
     )
 
 
@@ -67,6 +112,7 @@ def summarize(rows, mode):
     times = [a["timings_ms"]["generation"] for a in answers]
     called = [t for t in times if t > 0]
     cites = [ok for r in rows for ok in r[mode]["resolved"]]
+    checks = [check for r in rows for check in r[mode]["conditions"]]
 
     def ratio(n, total):
         return f"{n}/{total}"
@@ -84,6 +130,12 @@ def summarize(rows, mode):
     }
     return dict(
         **metrics,
+        complete_before_quotes=ratio(
+            sum(not c["missing_before_quotes"] for c in checks), len(checks)
+        ),
+        complete_condition_sets=ratio(
+            sum(not c["missing"] for c in checks), len(checks)
+        ),
         resolved_citations=ratio(sum(cites), len(cites)),
         declined_unanswerable=ratio(
             sum(r[mode]["answer"]["status"] == "insufficient evidence" for r in neg),
@@ -102,8 +154,15 @@ def summarize(rows, mode):
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--split", choices=["all", "dev", "held"], default="all")
+    parser.add_argument("--out", type=Path)
+    args = parser.parse_args()
     labels = Path("benchmark/queries.json")
-    items = json.loads(labels.read_text())
+    items = [
+        i for i in json.loads(labels.read_text()) if args.split in ("all", i["split"])
+    ]
+    rubric = json.loads(Path("benchmark/conditions.json").read_text())
     snap, chunks, _ = read()
     sources = {c["id"]: c for c in chunks}
     tag = next(m for m in server_info("tags")["models"] if m["name"] == "qwen2.5:0.5b")
@@ -127,7 +186,11 @@ def main():
         gold = {(g["date"], g["id"]): g["fact"] for g in item["gold"]}
         for mode in ("extractive", "ollama"):
             row[mode] = measure(
-                query.model_copy(update={"answer_mode": mode}), result, gold, sources
+                query.model_copy(update={"answer_mode": mode}),
+                result,
+                gold,
+                sources,
+                rubric,
             )
         rows.append(row)
     summary = {
@@ -137,9 +200,14 @@ def main():
             )
             for mode in ("extractive", "ollama")
         }
-        for split in ("all", "dev", "held")
+        for split in (("all", "dev", "held") if args.split == "all" else (args.split,))
     }
-    out = Path("reports/dense-generation.json")
+    out = args.out or Path("reports") / (
+        "dense-generation.json"
+        if args.split == "all"
+        else f"dense-generation-{args.split}.json"
+    )
+    out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(
         json.dumps(dict(metadata=metadata, summary=summary, queries=rows), indent=2)
         + "\n",

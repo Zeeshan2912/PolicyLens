@@ -1,0 +1,9 @@
+{
+  "TRV-IN-014@1/H2": ["booking date determines the cap", "regardless of the stay date"],
+  "TRV-IN-014@2/H2": ["booking date determines the cap", "regardless of the stay date"],
+  "EXP-GL-021@1/E1": ["within 30 calendar days of the purchase"],
+  "PRC-GL-018@1/V1": ["before their first invoice"],
+  "REM-GL-012@1/W1": ["sponsor approval before borrowing", "cash monitor allowance is unavailable to contractors"],
+  "EXP-UK-005@1/F1": ["GBP 28 per traveller", "alcohol is excluded"],
+  "PRC-GL-003@1/P2": ["3 written quotes", "above USD 5,000"]
+}
